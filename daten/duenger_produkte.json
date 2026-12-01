@@ -1,0 +1,841 @@
+{
+  "meta": {
+    "beschreibung": "Dünger-Stammdaten für Seed2Harvest (Hesi, BioBizz)",
+    "stand": "2026-12-01",
+    "hinweis": "Angaben laut Hersteller-/Händlerseiten, nicht unabhängig geprüft. null = nicht veröffentlicht oder nicht gefunden.",
+    "anzahl": 27
+  },
+  "duenger": [
+    {
+      "id": "hesi-tnt-complex",
+      "name": "TNT-Complex",
+      "hersteller": "Hesi",
+      "produktlinie": "Klassik",
+      "produktart": "Basisdünger",
+      "phasen": [
+        "Wachstum"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco"
+      ],
+      "npk_n": 3,
+      "npk_p": 2,
+      "npk_k": 3,
+      "npk_text": "3-2-3",
+      "dosierung_min": 2.5,
+      "dosierung_max": 5,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": "Steckling 2,5 ml/l, Wachstum 5 ml/l",
+      "organisch": false,
+      "hinweis": "Klassische Hesi-Linie, mineralisch (laut Händler nicht automatisch bio)",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema",
+        "https://cdn.shopify.com/s/files/1/1394/1353/files/HESI_Soil_Grow_Schedule.pdf"
+      ]
+    },
+    {
+      "id": "hesi-blueh-complex",
+      "name": "Blüh-Complex",
+      "hersteller": "Hesi",
+      "produktlinie": "Klassik",
+      "produktart": "Basisdünger",
+      "phasen": [
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde"
+      ],
+      "npk_n": 3,
+      "npk_p": 3,
+      "npk_k": 4,
+      "npk_text": "3-3-4",
+      "dosierung_min": 5,
+      "dosierung_max": 5,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": false,
+      "hinweis": "Klassische Hesi-Linie, mineralisch (laut Händler nicht automatisch bio)",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema",
+        "https://cdn.shopify.com/s/files/1/1394/1353/files/HESI_Soil_Grow_Schedule.pdf"
+      ]
+    },
+    {
+      "id": "hesi-phosphor-plus",
+      "name": "Phosphor Plus",
+      "hersteller": "Hesi",
+      "produktlinie": "Klassik",
+      "produktart": "Booster",
+      "phasen": [
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde"
+      ],
+      "npk_n": 0,
+      "npk_p": 7,
+      "npk_k": 5,
+      "npk_text": "PK 7-5",
+      "dosierung_min": 2.5,
+      "dosierung_max": 2.5,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": "Blüte Woche 4–7 zusätzlich zum Blüh-Complex",
+      "organisch": false,
+      "hinweis": "Klassische Hesi-Linie, mineralisch (laut Händler nicht automatisch bio)",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema",
+        "https://cdn.shopify.com/s/files/1/1394/1353/files/HESI_Soil_Grow_Schedule.pdf"
+      ]
+    },
+    {
+      "id": "hesi-coco",
+      "name": "Hesi Coco",
+      "hersteller": "Hesi",
+      "produktlinie": "Klassik",
+      "produktart": "Basisdünger",
+      "phasen": [
+        "Blüte"
+      ],
+      "substrate": [
+        "Coco"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": 5,
+      "dosierung_max": 5,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": false,
+      "hinweis": "Klassische Hesi-Linie, mineralisch (laut Händler nicht automatisch bio); NPK nicht gefunden",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema",
+        "https://cdn.shopify.com/s/files/1/1394/1353/files/HESI_Coco_Grow_Schedule.pdf"
+      ]
+    },
+    {
+      "id": "hesi-hydro-wuchs",
+      "name": "Hydro Wuchs",
+      "hersteller": "Hesi",
+      "produktlinie": "Klassik",
+      "produktart": "Basisdünger",
+      "phasen": [
+        "Wachstum"
+      ],
+      "substrate": [
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": 2.5,
+      "dosierung_max": 5,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": "Steckling 2,5 ml/l, Wachstum 5 ml/l",
+      "organisch": false,
+      "hinweis": "Klassische Hesi-Linie, mineralisch (laut Händler nicht automatisch bio); NPK nicht gefunden",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema"
+      ]
+    },
+    {
+      "id": "hesi-hydro-bluete",
+      "name": "Hydro Blüte",
+      "hersteller": "Hesi",
+      "produktlinie": "Klassik",
+      "produktart": "Basisdünger",
+      "phasen": [
+        "Blüte"
+      ],
+      "substrate": [
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": 5,
+      "dosierung_max": 5,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": false,
+      "hinweis": "Klassische Hesi-Linie, mineralisch (laut Händler nicht automatisch bio); NPK nicht gefunden",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema"
+      ]
+    },
+    {
+      "id": "hesi-pk-13-14",
+      "name": "PK 13/14",
+      "hersteller": "Hesi",
+      "produktlinie": "Klassik",
+      "produktart": "Booster",
+      "phasen": [
+        "Blüte"
+      ],
+      "substrate": [
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": 0,
+      "npk_p": 13,
+      "npk_k": 14,
+      "npk_text": "PK 13-14 (laut Produktname)",
+      "dosierung_min": 0.25,
+      "dosierung_max": 1.5,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": "Blüte Woche 4–7 steigend: 0,25 / 0,5 / 0,75 / 1,5 ml/l",
+      "organisch": false,
+      "hinweis": "Klassische Hesi-Linie, mineralisch (laut Händler nicht automatisch bio)",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema",
+        "https://cdn.shopify.com/s/files/1/1394/1353/files/HESI_Coco_Grow_Schedule.pdf"
+      ]
+    },
+    {
+      "id": "hesi-wurzel-complex",
+      "name": "Wurzel-Complex",
+      "hersteller": "Hesi",
+      "produktlinie": "Klassik",
+      "produktart": "Wurzelstimulator",
+      "phasen": [
+        "Steckling",
+        "Wachstum"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": 5,
+      "dosierung_max": 5,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": "Vom Steckling bis Blüte 1, bei Jungpflanzen 1–2× pro Woche, bei Stress 1–2×",
+      "organisch": null,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema",
+        "https://cdn.shopify.com/s/files/1/1394/1353/files/HESI_Soil_Grow_Schedule.pdf"
+      ]
+    },
+    {
+      "id": "hesi-powerzyme",
+      "name": "PowerZyme",
+      "hersteller": "Hesi",
+      "produktlinie": "Klassik",
+      "produktart": "Enzympräparat",
+      "phasen": [
+        "Wachstum",
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": 2,
+      "dosierung_max": 2,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": "1–2× pro Woche, durchgehend",
+      "organisch": null,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema",
+        "https://cdn.shopify.com/s/files/1/1394/1353/files/HESI_Soil_Grow_Schedule.pdf"
+      ]
+    },
+    {
+      "id": "hesi-supervit",
+      "name": "SuperVit",
+      "hersteller": "Hesi",
+      "produktlinie": "Klassik",
+      "produktart": "Vitamine/Aminosäuren",
+      "phasen": [
+        "Steckling",
+        "Wachstum",
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": 1,
+      "dosierung_max": 1,
+      "dosierung_einheit": "Tropfen/4,5 l",
+      "dosierung_hinweis": "1 Tropfen auf 4,5 l Wasser, regelmäßig",
+      "organisch": null,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema",
+        "https://cdn.shopify.com/s/files/1/1394/1353/files/HESI_Soil_Grow_Schedule.pdf"
+      ]
+    },
+    {
+      "id": "hesi-boost",
+      "name": "Boost",
+      "hersteller": "Hesi",
+      "produktlinie": "Klassik",
+      "produktart": "Blütestimulator",
+      "phasen": [
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": 0,
+      "npk_p": 1,
+      "npk_k": 1,
+      "npk_text": "PK 1-1 (laut Händler)",
+      "dosierung_min": 2,
+      "dosierung_max": 2,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": "Einmal zu Blütebeginn, danach 1–2× pro Woche (Blüte 4–7)",
+      "organisch": null,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema",
+        "https://cdn.shopify.com/s/files/1/1394/1353/files/HESI_Soil_Grow_Schedule.pdf"
+      ]
+    },
+    {
+      "id": "hesi-calmag",
+      "name": "CalMag",
+      "hersteller": "Hesi",
+      "produktlinie": "Klassik",
+      "produktart": "Zusatz (Ca/Mg)",
+      "phasen": [
+        "Wachstum",
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": 5,
+      "npk_p": 0,
+      "npk_k": 0,
+      "npk_text": "5-0-0 + 7,5 % MgO + 5 % CaO",
+      "dosierung_min": null,
+      "dosierung_max": null,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": null,
+      "hinweis": "Dosierung nicht gefunden",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema"
+      ]
+    },
+    {
+      "id": "hesi-bio-grow",
+      "name": "Bio Hesi Grow",
+      "hersteller": "Hesi",
+      "produktlinie": "Bio",
+      "produktart": "Basisdünger",
+      "phasen": [
+        "Wachstum"
+      ],
+      "substrate": [
+        "Erde"
+      ],
+      "npk_n": 4,
+      "npk_p": 1,
+      "npk_k": 4,
+      "npk_text": "4-1-4",
+      "dosierung_min": null,
+      "dosierung_max": null,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": true,
+      "hinweis": "Dosierung nicht gefunden",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema"
+      ]
+    },
+    {
+      "id": "hesi-bio-bloom",
+      "name": "Bio Hesi Bloom",
+      "hersteller": "Hesi",
+      "produktlinie": "Bio",
+      "produktart": "Basisdünger",
+      "phasen": [
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde"
+      ],
+      "npk_n": 4,
+      "npk_p": 2,
+      "npk_k": 4,
+      "npk_text": "4-2-4",
+      "dosierung_min": null,
+      "dosierung_max": null,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": true,
+      "hinweis": "Dosierung nicht gefunden",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema"
+      ]
+    },
+    {
+      "id": "biobizz-bio-grow",
+      "name": "Bio·Grow",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "Basisdünger",
+      "phasen": [
+        "Wachstum",
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": 4,
+      "npk_p": 3,
+      "npk_k": 6,
+      "npk_text": "4-3-6",
+      "dosierung_min": 1,
+      "dosierung_max": 4,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": "Auf Zuckerrübenvinasse-Basis, auch in der Blüte weiter geben",
+      "organisch": true,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf",
+        "https://www.growell.co.uk/blogs/hints-tips/biobizz-grow-as-nature-intended",
+        "https://foliage-factory.com/products/biobizz-bio-grow"
+      ]
+    },
+    {
+      "id": "biobizz-bio-bloom",
+      "name": "Bio·Bloom",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "Basisdünger",
+      "phasen": [
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": 2,
+      "npk_p": 7,
+      "npk_k": 4,
+      "npk_text": "2-7-4",
+      "dosierung_min": 1,
+      "dosierung_max": 4,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": true,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf",
+        "https://www.growell.co.uk/blogs/hints-tips/biobizz-grow-as-nature-intended",
+        "https://cdn.shopify.com/s/files/1/0814/9149/3193/files/Data-Sheets-General-DE-Bio-Bloom.pdf"
+      ]
+    },
+    {
+      "id": "biobizz-fish-mix",
+      "name": "Fish·Mix",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "Basisdünger",
+      "phasen": [
+        "Wachstum"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco"
+      ],
+      "npk_n": 4,
+      "npk_p": 0,
+      "npk_k": 3,
+      "npk_text": "4-0-3 (US-Händlerangabe)",
+      "dosierung_min": 1,
+      "dosierung_max": 4,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": "Alternative zu Bio·Grow im Wachstum; auch als Blattspray 1–2 ml/l",
+      "organisch": true,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf",
+        "https://www.1000bulbs.com/product/97503/GROW-BBFM1L.html"
+      ]
+    },
+    {
+      "id": "biobizz-top-max",
+      "name": "Top·Max",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "Blütestimulator",
+      "phasen": [
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": 1,
+      "dosierung_max": 4,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": true,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf",
+        "https://www.growell.co.uk/blogs/hints-tips/biobizz-grow-as-nature-intended"
+      ]
+    },
+    {
+      "id": "biobizz-root-juice",
+      "name": "Root·Juice",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "Wurzelstimulator",
+      "phasen": [
+        "Steckling",
+        "Wachstum"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": 2,
+      "dosierung_max": 4,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": "Anzucht/Wachstum 4 ml/l, Blüte 1–2 noch 2 ml/l",
+      "organisch": true,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf",
+        "https://www.growell.co.uk/blogs/hints-tips/biobizz-grow-as-nature-intended"
+      ]
+    },
+    {
+      "id": "biobizz-alg-a-mic",
+      "name": "Alg·A·Mic",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "Stimulator (Algenextrakt)",
+      "phasen": [
+        "Wachstum",
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": 1,
+      "dosierung_max": 4,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": "Bewässerungssysteme 1–2 ml/l; Blattspray 1–2 ml/l bis Blüte Woche 2",
+      "organisch": true,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf",
+        "https://www.growell.co.uk/blogs/hints-tips/biobizz-grow-as-nature-intended",
+        "https://www.htgsupply.com/wp-content/uploads/2023/06/Data-Sheets-General-EN-Alg-a-Mic.pdf"
+      ]
+    },
+    {
+      "id": "biobizz-acti-vera",
+      "name": "Acti·Vera",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "Aktivator (Aloe vera)",
+      "phasen": [
+        "Wachstum",
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": 1,
+      "dosierung_max": 5,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": "Bereich aus dem Düngeschema abgeleitet",
+      "organisch": true,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf"
+      ]
+    },
+    {
+      "id": "biobizz-bio-heaven",
+      "name": "Bio·Heaven",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "Booster (Biostimulator)",
+      "phasen": [
+        "Wachstum",
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": 2,
+      "dosierung_max": 5,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": true,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf",
+        "https://www.growell.co.uk/blogs/hints-tips/biobizz-grow-as-nature-intended"
+      ]
+    },
+    {
+      "id": "biobizz-microbes",
+      "name": "Microbes",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "Mikroorganismen",
+      "phasen": [
+        "Steckling",
+        "Wachstum",
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": 0.2,
+      "dosierung_max": 0.4,
+      "dosierung_einheit": "g/l",
+      "dosierung_hinweis": "1× pro Woche, bei hohem Bedarf 2×",
+      "organisch": true,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf"
+      ]
+    },
+    {
+      "id": "biobizz-calmag",
+      "name": "CalMag",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "Zusatz (Ca/Mg)",
+      "phasen": [
+        "Wachstum",
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": null,
+      "dosierung_max": null,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": null,
+      "hinweis": "Für weiches Wasser/Osmosewasser; Werte nicht recherchiert",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf"
+      ]
+    },
+    {
+      "id": "biobizz-leaf-coat",
+      "name": "Leaf·Coat",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "Pflanzenstärkung (Blattschutz)",
+      "phasen": [
+        "Wachstum",
+        "Blüte"
+      ],
+      "substrate": [
+        "Erde",
+        "Coco"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": null,
+      "dosierung_max": null,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": null,
+      "hinweis": "Bei Schädlingsproblemen; Werte nicht recherchiert",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf"
+      ]
+    },
+    {
+      "id": "biobizz-bio-up",
+      "name": "Bio·Up",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "pH-Regulator (plus)",
+      "phasen": [],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": null,
+      "dosierung_max": null,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": null,
+      "hinweis": null,
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf"
+      ]
+    },
+    {
+      "id": "biobizz-bio-down",
+      "name": "Bio·Down",
+      "hersteller": "BioBizz",
+      "produktlinie": null,
+      "produktart": "pH-Regulator (minus)",
+      "phasen": [],
+      "substrate": [
+        "Erde",
+        "Coco",
+        "Hydro"
+      ],
+      "npk_n": null,
+      "npk_p": null,
+      "npk_k": null,
+      "npk_text": null,
+      "dosierung_min": null,
+      "dosierung_max": null,
+      "dosierung_einheit": "ml/l",
+      "dosierung_hinweis": null,
+      "organisch": null,
+      "hinweis": "Bei hartem Wasser",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf"
+      ]
+    }
+  ]
+}

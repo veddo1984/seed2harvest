@@ -1,0 +1,44 @@
+/* Seed2Harvest-Farben für den Django-Admin (Palette aus branding/farben.css) */
+:root, html[data-theme="light"] {
+  --grow-green: #4CAF50;
+  --grow-green-dark: #1B5E20;
+  --grow-amber: #F2A93B;
+  --grow-charcoal: #2B2B2B;
+  --grow-cream: #FAF8F2;
+
+  --primary: var(--grow-green);
+  --secondary: var(--grow-green-dark);
+  --accent: var(--grow-amber);
+  --primary-fg: #fff;
+  --body-fg: var(--grow-charcoal);
+  --body-bg: var(--grow-cream);
+  --header-color: #fff;
+  --header-branding-color: #fff;
+  --header-bg: var(--grow-green-dark);
+  --header-link-color: #fff;
+  --breadcrumbs-bg: var(--grow-green);
+  --breadcrumbs-link-fg: #fff;
+  --link-fg: var(--grow-green-dark);
+  --link-hover-color: var(--grow-green);
+  --link-selected-fg: var(--grow-green-dark);
+  --button-bg: var(--grow-green);
+  --button-hover-bg: var(--grow-green-dark);
+  --default-button-bg: var(--grow-green-dark);
+  --default-button-hover-bg: #0f3d13;
+  --selected-row: #e8f5e9;
+  --selected-bg: #e8f5e9;
+  --object-tools-bg: var(--grow-charcoal);
+  --object-tools-hover-bg: var(--grow-green-dark);
+  --darkened-bg: #f1efe6;
+  --hairline-color: #e4e1d6;
+}
+
+#header { align-items: center; }
+.s2h-brand { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; }
+.s2h-brand img { background: #fff; border-radius: 50%; padding: 2px; object-fit: contain; }
+.s2h-brand span { font-weight: 600; letter-spacing: .02em; }
+.s2h-brand small { font-weight: 400; opacity: .8; margin-left: .25rem; }
+#site-name a, #site-name a:link, #site-name a:visited { color: #fff; }
+.module caption, .module h2, .inline-group h2 { background: var(--grow-green-dark); }
+.object-tools a.import_link, .object-tools a.export_link { background: var(--grow-amber); color: var(--grow-charcoal); }
+.object-tools a.import_link:hover, .object-tools a.export_link:hover { background: var(--grow-green-dark); color: #fff; }

@@ -1,0 +1,21 @@
+/* Grow App Farbpalette – Bootstrap 5 Overrides */
+:root {
+  --grow-green: #4CAF50;      /* Primär: Buttons, Links, aktive Zustände */
+  --grow-green-dark: #1B5E20; /* Navbar, Footer, Überschriften */
+  --grow-amber: #F2A93B;      /* Akzent: Hinweise, Badges, Blüte-Phase */
+  --grow-charcoal: #2B2B2B;   /* Text, Outlines (wie Hut/Konturen im Logo) */
+  --grow-cream: #FAF8F2;      /* Seitenhintergrund */
+
+  --bs-primary: var(--grow-green);
+  --bs-primary-rgb: 76, 175, 80;
+  --bs-secondary: var(--grow-green-dark);
+  --bs-secondary-rgb: 27, 94, 32;
+  --bs-warning: var(--grow-amber);
+  --bs-warning-rgb: 242, 169, 59;
+  --bs-dark: var(--grow-charcoal);
+  --bs-dark-rgb: 43, 43, 43;
+  --bs-body-bg: var(--grow-cream);
+  --bs-body-color: var(--grow-charcoal);
+  --bs-link-color: var(--grow-green-dark);
+  --bs-link-hover-color: var(--grow-green);
+}

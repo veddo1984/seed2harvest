@@ -1,0 +1,439 @@
+﻿schema_id;woche_nr;phase;label;licht_h;duenger_id;menge;einheit;alternative_zu;hinweis
+hesi-erde;0;Steckling;Steckling/Sämling;18;hesi-tnt-complex;2.5;ml/l;;
+hesi-erde;0;Steckling;Steckling/Sämling;18;hesi-wurzel-complex;5;ml/l;;
+hesi-erde;0;Steckling;Steckling/Sämling;18;hesi-powerzyme;2;ml/l;;
+hesi-erde;0;Steckling;Steckling/Sämling;18;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-erde;1;Wachstum;Wachstum 1;18;hesi-tnt-complex;5;ml/l;;
+hesi-erde;1;Wachstum;Wachstum 1;18;hesi-wurzel-complex;5;ml/l;;
+hesi-erde;1;Wachstum;Wachstum 1;18;hesi-powerzyme;2;ml/l;;
+hesi-erde;1;Wachstum;Wachstum 1;18;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-erde;2;Wachstum;Wachstum 2;18;hesi-tnt-complex;5;ml/l;;Woche kann bei längerer Wachstumsphase wiederholt werden
+hesi-erde;2;Wachstum;Wachstum 2;18;hesi-wurzel-complex;5;ml/l;;Woche kann bei längerer Wachstumsphase wiederholt werden
+hesi-erde;2;Wachstum;Wachstum 2;18;hesi-powerzyme;2;ml/l;;Woche kann bei längerer Wachstumsphase wiederholt werden
+hesi-erde;2;Wachstum;Wachstum 2;18;hesi-supervit;1;Tropfen/4,5 l;;Woche kann bei längerer Wachstumsphase wiederholt werden
+hesi-erde;3;Blüte;Blüte 1;12;hesi-blueh-complex;5;ml/l;;Boost einmalig zu Blütebeginn
+hesi-erde;3;Blüte;Blüte 1;12;hesi-powerzyme;2;ml/l;;Boost einmalig zu Blütebeginn
+hesi-erde;3;Blüte;Blüte 1;12;hesi-supervit;1;Tropfen/4,5 l;;Boost einmalig zu Blütebeginn
+hesi-erde;3;Blüte;Blüte 1;12;hesi-wurzel-complex;5;ml/l;;Boost einmalig zu Blütebeginn
+hesi-erde;3;Blüte;Blüte 1;12;hesi-boost;2;ml/l;;Boost einmalig zu Blütebeginn
+hesi-erde;4;Blüte;Blüte 2;12;hesi-blueh-complex;5;ml/l;;
+hesi-erde;4;Blüte;Blüte 2;12;hesi-powerzyme;2;ml/l;;
+hesi-erde;4;Blüte;Blüte 2;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-erde;5;Blüte;Blüte 3;12;hesi-blueh-complex;5;ml/l;;
+hesi-erde;5;Blüte;Blüte 3;12;hesi-powerzyme;2;ml/l;;
+hesi-erde;5;Blüte;Blüte 3;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-erde;6;Blüte;Blüte 4;12;hesi-blueh-complex;5;ml/l;;
+hesi-erde;6;Blüte;Blüte 4;12;hesi-powerzyme;2;ml/l;;
+hesi-erde;6;Blüte;Blüte 4;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-erde;6;Blüte;Blüte 4;12;hesi-phosphor-plus;2.5;ml/l;;
+hesi-erde;6;Blüte;Blüte 4;12;hesi-boost;2;ml/l;;
+hesi-erde;7;Blüte;Blüte 5;12;hesi-blueh-complex;5;ml/l;;
+hesi-erde;7;Blüte;Blüte 5;12;hesi-powerzyme;2;ml/l;;
+hesi-erde;7;Blüte;Blüte 5;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-erde;7;Blüte;Blüte 5;12;hesi-phosphor-plus;2.5;ml/l;;
+hesi-erde;7;Blüte;Blüte 5;12;hesi-boost;2;ml/l;;
+hesi-erde;8;Blüte;Blüte 6;12;hesi-blueh-complex;5;ml/l;;
+hesi-erde;8;Blüte;Blüte 6;12;hesi-powerzyme;2;ml/l;;
+hesi-erde;8;Blüte;Blüte 6;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-erde;8;Blüte;Blüte 6;12;hesi-phosphor-plus;2.5;ml/l;;
+hesi-erde;8;Blüte;Blüte 6;12;hesi-boost;2;ml/l;;
+hesi-erde;9;Blüte;Blüte 7;12;hesi-blueh-complex;5;ml/l;;
+hesi-erde;9;Blüte;Blüte 7;12;hesi-powerzyme;2;ml/l;;
+hesi-erde;9;Blüte;Blüte 7;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-erde;9;Blüte;Blüte 7;12;hesi-phosphor-plus;2.5;ml/l;;
+hesi-erde;9;Blüte;Blüte 7;12;hesi-boost;2;ml/l;;
+hesi-erde;10;Spülen;Blüte 8;12;;;;;Nur klares Wasser (spülen)
+hesi-coco;0;Steckling;Steckling/Sämling;18;hesi-tnt-complex;2.5;ml/l;;
+hesi-coco;0;Steckling;Steckling/Sämling;18;hesi-wurzel-complex;5;ml/l;;
+hesi-coco;0;Steckling;Steckling/Sämling;18;hesi-powerzyme;2;ml/l;;
+hesi-coco;0;Steckling;Steckling/Sämling;18;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-coco;1;Wachstum;Wachstum 1;18;hesi-tnt-complex;5;ml/l;;
+hesi-coco;1;Wachstum;Wachstum 1;18;hesi-wurzel-complex;5;ml/l;;
+hesi-coco;1;Wachstum;Wachstum 1;18;hesi-powerzyme;2;ml/l;;
+hesi-coco;1;Wachstum;Wachstum 1;18;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-coco;2;Wachstum;Wachstum 2;18;hesi-tnt-complex;5;ml/l;;Woche kann bei längerer Wachstumsphase wiederholt werden
+hesi-coco;2;Wachstum;Wachstum 2;18;hesi-wurzel-complex;5;ml/l;;Woche kann bei längerer Wachstumsphase wiederholt werden
+hesi-coco;2;Wachstum;Wachstum 2;18;hesi-powerzyme;2;ml/l;;Woche kann bei längerer Wachstumsphase wiederholt werden
+hesi-coco;2;Wachstum;Wachstum 2;18;hesi-supervit;1;Tropfen/4,5 l;;Woche kann bei längerer Wachstumsphase wiederholt werden
+hesi-coco;3;Blüte;Blüte 1;12;hesi-coco;5;ml/l;;Boost einmalig zu Blütebeginn
+hesi-coco;3;Blüte;Blüte 1;12;hesi-powerzyme;2;ml/l;;Boost einmalig zu Blütebeginn
+hesi-coco;3;Blüte;Blüte 1;12;hesi-supervit;1;Tropfen/4,5 l;;Boost einmalig zu Blütebeginn
+hesi-coco;3;Blüte;Blüte 1;12;hesi-wurzel-complex;5;ml/l;;Boost einmalig zu Blütebeginn
+hesi-coco;3;Blüte;Blüte 1;12;hesi-boost;2;ml/l;;Boost einmalig zu Blütebeginn
+hesi-coco;4;Blüte;Blüte 2;12;hesi-coco;5;ml/l;;
+hesi-coco;4;Blüte;Blüte 2;12;hesi-powerzyme;2;ml/l;;
+hesi-coco;4;Blüte;Blüte 2;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-coco;5;Blüte;Blüte 3;12;hesi-coco;5;ml/l;;
+hesi-coco;5;Blüte;Blüte 3;12;hesi-powerzyme;2;ml/l;;
+hesi-coco;5;Blüte;Blüte 3;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-coco;6;Blüte;Blüte 4;12;hesi-coco;5;ml/l;;
+hesi-coco;6;Blüte;Blüte 4;12;hesi-powerzyme;2;ml/l;;
+hesi-coco;6;Blüte;Blüte 4;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-coco;6;Blüte;Blüte 4;12;hesi-pk-13-14;0.25;ml/l;;
+hesi-coco;6;Blüte;Blüte 4;12;hesi-boost;2;ml/l;;
+hesi-coco;7;Blüte;Blüte 5;12;hesi-coco;5;ml/l;;
+hesi-coco;7;Blüte;Blüte 5;12;hesi-powerzyme;2;ml/l;;
+hesi-coco;7;Blüte;Blüte 5;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-coco;7;Blüte;Blüte 5;12;hesi-pk-13-14;0.5;ml/l;;
+hesi-coco;7;Blüte;Blüte 5;12;hesi-boost;2;ml/l;;
+hesi-coco;8;Blüte;Blüte 6;12;hesi-coco;5;ml/l;;
+hesi-coco;8;Blüte;Blüte 6;12;hesi-powerzyme;2;ml/l;;
+hesi-coco;8;Blüte;Blüte 6;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-coco;8;Blüte;Blüte 6;12;hesi-pk-13-14;0.75;ml/l;;
+hesi-coco;8;Blüte;Blüte 6;12;hesi-boost;2;ml/l;;
+hesi-coco;9;Blüte;Blüte 7;12;hesi-coco;5;ml/l;;
+hesi-coco;9;Blüte;Blüte 7;12;hesi-powerzyme;2;ml/l;;
+hesi-coco;9;Blüte;Blüte 7;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-coco;9;Blüte;Blüte 7;12;hesi-pk-13-14;1.5;ml/l;;
+hesi-coco;9;Blüte;Blüte 7;12;hesi-boost;2;ml/l;;
+hesi-coco;10;Spülen;Blüte 8;12;;;;;Nur klares Wasser (spülen)
+hesi-hydro;0;Steckling;Steckling/Sämling;18;hesi-hydro-wuchs;2.5;ml/l;;
+hesi-hydro;0;Steckling;Steckling/Sämling;18;hesi-wurzel-complex;5;ml/l;;
+hesi-hydro;0;Steckling;Steckling/Sämling;18;hesi-powerzyme;2;ml/l;;
+hesi-hydro;0;Steckling;Steckling/Sämling;18;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-hydro;1;Wachstum;Wachstum 1;18;hesi-hydro-wuchs;5;ml/l;;
+hesi-hydro;1;Wachstum;Wachstum 1;18;hesi-wurzel-complex;5;ml/l;;
+hesi-hydro;1;Wachstum;Wachstum 1;18;hesi-powerzyme;2;ml/l;;
+hesi-hydro;1;Wachstum;Wachstum 1;18;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-hydro;2;Wachstum;Wachstum 2;18;hesi-hydro-wuchs;5;ml/l;;Woche kann bei längerer Wachstumsphase wiederholt werden
+hesi-hydro;2;Wachstum;Wachstum 2;18;hesi-wurzel-complex;5;ml/l;;Woche kann bei längerer Wachstumsphase wiederholt werden
+hesi-hydro;2;Wachstum;Wachstum 2;18;hesi-powerzyme;2;ml/l;;Woche kann bei längerer Wachstumsphase wiederholt werden
+hesi-hydro;2;Wachstum;Wachstum 2;18;hesi-supervit;1;Tropfen/4,5 l;;Woche kann bei längerer Wachstumsphase wiederholt werden
+hesi-hydro;3;Blüte;Blüte 1;12;hesi-hydro-bluete;5;ml/l;;Boost einmalig zu Blütebeginn
+hesi-hydro;3;Blüte;Blüte 1;12;hesi-powerzyme;2;ml/l;;Boost einmalig zu Blütebeginn
+hesi-hydro;3;Blüte;Blüte 1;12;hesi-supervit;1;Tropfen/4,5 l;;Boost einmalig zu Blütebeginn
+hesi-hydro;3;Blüte;Blüte 1;12;hesi-wurzel-complex;5;ml/l;;Boost einmalig zu Blütebeginn
+hesi-hydro;3;Blüte;Blüte 1;12;hesi-boost;2;ml/l;;Boost einmalig zu Blütebeginn
+hesi-hydro;4;Blüte;Blüte 2;12;hesi-hydro-bluete;5;ml/l;;
+hesi-hydro;4;Blüte;Blüte 2;12;hesi-powerzyme;2;ml/l;;
+hesi-hydro;4;Blüte;Blüte 2;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-hydro;5;Blüte;Blüte 3;12;hesi-hydro-bluete;5;ml/l;;
+hesi-hydro;5;Blüte;Blüte 3;12;hesi-powerzyme;2;ml/l;;
+hesi-hydro;5;Blüte;Blüte 3;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-hydro;6;Blüte;Blüte 4;12;hesi-hydro-bluete;5;ml/l;;
+hesi-hydro;6;Blüte;Blüte 4;12;hesi-powerzyme;2;ml/l;;
+hesi-hydro;6;Blüte;Blüte 4;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-hydro;6;Blüte;Blüte 4;12;hesi-pk-13-14;0.25;ml/l;;
+hesi-hydro;6;Blüte;Blüte 4;12;hesi-boost;2;ml/l;;
+hesi-hydro;7;Blüte;Blüte 5;12;hesi-hydro-bluete;5;ml/l;;
+hesi-hydro;7;Blüte;Blüte 5;12;hesi-powerzyme;2;ml/l;;
+hesi-hydro;7;Blüte;Blüte 5;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-hydro;7;Blüte;Blüte 5;12;hesi-pk-13-14;0.5;ml/l;;
+hesi-hydro;7;Blüte;Blüte 5;12;hesi-boost;2;ml/l;;
+hesi-hydro;8;Blüte;Blüte 6;12;hesi-hydro-bluete;5;ml/l;;
+hesi-hydro;8;Blüte;Blüte 6;12;hesi-powerzyme;2;ml/l;;
+hesi-hydro;8;Blüte;Blüte 6;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-hydro;8;Blüte;Blüte 6;12;hesi-pk-13-14;0.75;ml/l;;
+hesi-hydro;8;Blüte;Blüte 6;12;hesi-boost;2;ml/l;;
+hesi-hydro;9;Blüte;Blüte 7;12;hesi-hydro-bluete;5;ml/l;;
+hesi-hydro;9;Blüte;Blüte 7;12;hesi-powerzyme;2;ml/l;;
+hesi-hydro;9;Blüte;Blüte 7;12;hesi-supervit;1;Tropfen/4,5 l;;
+hesi-hydro;9;Blüte;Blüte 7;12;hesi-pk-13-14;1.5;ml/l;;
+hesi-hydro;9;Blüte;Blüte 7;12;hesi-boost;2;ml/l;;
+hesi-hydro;10;Spülen;Blüte 8;12;;;;;Nur klares Wasser (spülen)
+biobizz-light-mix;0;Steckling;Anzucht;18;biobizz-root-juice;4;ml/l;;
+biobizz-light-mix;0;Steckling;Anzucht;18;biobizz-microbes;0.4;g/l;;
+biobizz-light-mix;0;Steckling;Anzucht;18;biobizz-bio-grow;2;ml/l;;
+biobizz-light-mix;0;Steckling;Anzucht;18;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-light-mix;0;Steckling;Anzucht;18;biobizz-bio-heaven;2;ml/l;;
+biobizz-light-mix;0;Steckling;Anzucht;18;biobizz-acti-vera;2;ml/l;;
+biobizz-light-mix;1;Wachstum;Wachstum;18;biobizz-root-juice;4;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix;1;Wachstum;Wachstum;18;biobizz-microbes;0.4;g/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix;1;Wachstum;Wachstum;18;biobizz-bio-grow;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix;1;Wachstum;Wachstum;18;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix;1;Wachstum;Wachstum;18;biobizz-bio-heaven;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix;1;Wachstum;Wachstum;18;biobizz-acti-vera;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix;1;Wachstum;Wachstum;18;biobizz-alg-a-mic;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix;2;Blüte;Blüte 1;12;biobizz-root-juice;2;ml/l;;
+biobizz-light-mix;2;Blüte;Blüte 1;12;biobizz-microbes;0.2;g/l;;
+biobizz-light-mix;2;Blüte;Blüte 1;12;biobizz-bio-grow;3;ml/l;;
+biobizz-light-mix;2;Blüte;Blüte 1;12;biobizz-fish-mix;3;ml/l;biobizz-bio-grow;
+biobizz-light-mix;2;Blüte;Blüte 1;12;biobizz-bio-bloom;2;ml/l;;
+biobizz-light-mix;2;Blüte;Blüte 1;12;biobizz-top-max;1;ml/l;;
+biobizz-light-mix;2;Blüte;Blüte 1;12;biobizz-bio-heaven;2;ml/l;;
+biobizz-light-mix;2;Blüte;Blüte 1;12;biobizz-acti-vera;3;ml/l;;
+biobizz-light-mix;2;Blüte;Blüte 1;12;biobizz-alg-a-mic;2;ml/l;;
+biobizz-light-mix;3;Blüte;Blüte 2;12;biobizz-root-juice;2;ml/l;;
+biobizz-light-mix;3;Blüte;Blüte 2;12;biobizz-microbes;0.2;g/l;;
+biobizz-light-mix;3;Blüte;Blüte 2;12;biobizz-bio-grow;4;ml/l;;
+biobizz-light-mix;3;Blüte;Blüte 2;12;biobizz-fish-mix;4;ml/l;biobizz-bio-grow;
+biobizz-light-mix;3;Blüte;Blüte 2;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-light-mix;3;Blüte;Blüte 2;12;biobizz-top-max;2;ml/l;;
+biobizz-light-mix;3;Blüte;Blüte 2;12;biobizz-bio-heaven;3;ml/l;;
+biobizz-light-mix;3;Blüte;Blüte 2;12;biobizz-acti-vera;4;ml/l;;
+biobizz-light-mix;3;Blüte;Blüte 2;12;biobizz-alg-a-mic;2;ml/l;;
+biobizz-light-mix;4;Blüte;Blüte 3;12;biobizz-microbes;0.4;g/l;;
+biobizz-light-mix;4;Blüte;Blüte 3;12;biobizz-bio-grow;4;ml/l;;
+biobizz-light-mix;4;Blüte;Blüte 3;12;biobizz-fish-mix;4;ml/l;biobizz-bio-grow;
+biobizz-light-mix;4;Blüte;Blüte 3;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-light-mix;4;Blüte;Blüte 3;12;biobizz-top-max;2;ml/l;;
+biobizz-light-mix;4;Blüte;Blüte 3;12;biobizz-bio-heaven;4;ml/l;;
+biobizz-light-mix;4;Blüte;Blüte 3;12;biobizz-acti-vera;5;ml/l;;
+biobizz-light-mix;4;Blüte;Blüte 3;12;biobizz-alg-a-mic;3;ml/l;;
+biobizz-light-mix;5;Blüte;Blüte 4;12;biobizz-microbes;0.4;g/l;;
+biobizz-light-mix;5;Blüte;Blüte 4;12;biobizz-bio-grow;4;ml/l;;
+biobizz-light-mix;5;Blüte;Blüte 4;12;biobizz-fish-mix;4;ml/l;biobizz-bio-grow;
+biobizz-light-mix;5;Blüte;Blüte 4;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-light-mix;5;Blüte;Blüte 4;12;biobizz-top-max;3;ml/l;;
+biobizz-light-mix;5;Blüte;Blüte 4;12;biobizz-bio-heaven;5;ml/l;;
+biobizz-light-mix;5;Blüte;Blüte 4;12;biobizz-acti-vera;5;ml/l;;
+biobizz-light-mix;5;Blüte;Blüte 4;12;biobizz-alg-a-mic;3;ml/l;;
+biobizz-light-mix;6;Blüte;Blüte 5;12;biobizz-microbes;0.4;g/l;;
+biobizz-light-mix;6;Blüte;Blüte 5;12;biobizz-bio-grow;2;ml/l;;
+biobizz-light-mix;6;Blüte;Blüte 5;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-light-mix;6;Blüte;Blüte 5;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-light-mix;6;Blüte;Blüte 5;12;biobizz-top-max;3;ml/l;;
+biobizz-light-mix;6;Blüte;Blüte 5;12;biobizz-bio-heaven;5;ml/l;;
+biobizz-light-mix;6;Blüte;Blüte 5;12;biobizz-acti-vera;3;ml/l;;
+biobizz-light-mix;6;Blüte;Blüte 5;12;biobizz-alg-a-mic;4;ml/l;;
+biobizz-light-mix;7;Blüte;Blüte 6;12;biobizz-microbes;0.2;g/l;;
+biobizz-light-mix;7;Blüte;Blüte 6;12;biobizz-bio-grow;2;ml/l;;
+biobizz-light-mix;7;Blüte;Blüte 6;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-light-mix;7;Blüte;Blüte 6;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-light-mix;7;Blüte;Blüte 6;12;biobizz-top-max;4;ml/l;;
+biobizz-light-mix;7;Blüte;Blüte 6;12;biobizz-bio-heaven;3;ml/l;;
+biobizz-light-mix;7;Blüte;Blüte 6;12;biobizz-acti-vera;3;ml/l;;
+biobizz-light-mix;7;Blüte;Blüte 6;12;biobizz-alg-a-mic;4;ml/l;;
+biobizz-light-mix;8;Blüte;Blüte 7;12;biobizz-microbes;0.2;g/l;;
+biobizz-light-mix;8;Blüte;Blüte 7;12;biobizz-bio-grow;2;ml/l;;
+biobizz-light-mix;8;Blüte;Blüte 7;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-light-mix;8;Blüte;Blüte 7;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-light-mix;8;Blüte;Blüte 7;12;biobizz-top-max;4;ml/l;;
+biobizz-light-mix;8;Blüte;Blüte 7;12;biobizz-bio-heaven;3;ml/l;;
+biobizz-light-mix;8;Blüte;Blüte 7;12;biobizz-acti-vera;2;ml/l;;
+biobizz-light-mix;8;Blüte;Blüte 7;12;biobizz-alg-a-mic;3;ml/l;;
+biobizz-light-mix;9;Blüte;Blüte 8;12;biobizz-microbes;0.2;g/l;;
+biobizz-light-mix;9;Blüte;Blüte 8;12;biobizz-bio-grow;1;ml/l;;
+biobizz-light-mix;9;Blüte;Blüte 8;12;biobizz-fish-mix;1;ml/l;biobizz-bio-grow;
+biobizz-light-mix;9;Blüte;Blüte 8;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-light-mix;9;Blüte;Blüte 8;12;biobizz-top-max;1;ml/l;;
+biobizz-light-mix;9;Blüte;Blüte 8;12;biobizz-bio-heaven;2;ml/l;;
+biobizz-light-mix;9;Blüte;Blüte 8;12;biobizz-acti-vera;1;ml/l;;
+biobizz-light-mix;9;Blüte;Blüte 8;12;biobizz-alg-a-mic;2;ml/l;;
+biobizz-light-mix;10;Spülen;Blüte 9;12;;;;;Nur Wasser
+biobizz-light-mix;11;Ernte;Blüte 10;12;;;;;Ernte
+biobizz-all-mix;0;Steckling;Anzucht;18;biobizz-root-juice;4;ml/l;;
+biobizz-all-mix;0;Steckling;Anzucht;18;biobizz-microbes;0.4;g/l;;
+biobizz-all-mix;0;Steckling;Anzucht;18;biobizz-bio-grow;2;ml/l;;
+biobizz-all-mix;0;Steckling;Anzucht;18;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-all-mix;0;Steckling;Anzucht;18;biobizz-bio-heaven;2;ml/l;;
+biobizz-all-mix;0;Steckling;Anzucht;18;biobizz-acti-vera;2;ml/l;;
+biobizz-all-mix;1;Wachstum;Wachstum;18;biobizz-root-juice;4;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-all-mix;1;Wachstum;Wachstum;18;biobizz-microbes;0.4;g/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-all-mix;1;Wachstum;Wachstum;18;biobizz-bio-grow;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-all-mix;1;Wachstum;Wachstum;18;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;Dauer der Wachstumsphase frei wählbar
+biobizz-all-mix;1;Wachstum;Wachstum;18;biobizz-bio-heaven;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-all-mix;1;Wachstum;Wachstum;18;biobizz-acti-vera;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-all-mix;2;Blüte;Blüte 1;12;biobizz-root-juice;2;ml/l;;
+biobizz-all-mix;2;Blüte;Blüte 1;12;biobizz-microbes;0.2;g/l;;
+biobizz-all-mix;2;Blüte;Blüte 1;12;biobizz-bio-grow;3;ml/l;;
+biobizz-all-mix;2;Blüte;Blüte 1;12;biobizz-fish-mix;3;ml/l;biobizz-bio-grow;
+biobizz-all-mix;2;Blüte;Blüte 1;12;biobizz-bio-bloom;1;ml/l;;
+biobizz-all-mix;2;Blüte;Blüte 1;12;biobizz-top-max;1;ml/l;;
+biobizz-all-mix;2;Blüte;Blüte 1;12;biobizz-bio-heaven;2;ml/l;;
+biobizz-all-mix;2;Blüte;Blüte 1;12;biobizz-acti-vera;3;ml/l;;
+biobizz-all-mix;3;Blüte;Blüte 2;12;biobizz-root-juice;2;ml/l;;
+biobizz-all-mix;3;Blüte;Blüte 2;12;biobizz-microbes;0.2;g/l;;
+biobizz-all-mix;3;Blüte;Blüte 2;12;biobizz-bio-grow;2;ml/l;;
+biobizz-all-mix;3;Blüte;Blüte 2;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-all-mix;3;Blüte;Blüte 2;12;biobizz-bio-bloom;2;ml/l;;
+biobizz-all-mix;3;Blüte;Blüte 2;12;biobizz-top-max;2;ml/l;;
+biobizz-all-mix;3;Blüte;Blüte 2;12;biobizz-bio-heaven;3;ml/l;;
+biobizz-all-mix;3;Blüte;Blüte 2;12;biobizz-acti-vera;4;ml/l;;
+biobizz-all-mix;4;Blüte;Blüte 3;12;biobizz-microbes;0.4;g/l;;
+biobizz-all-mix;4;Blüte;Blüte 3;12;biobizz-bio-grow;2;ml/l;;
+biobizz-all-mix;4;Blüte;Blüte 3;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-all-mix;4;Blüte;Blüte 3;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-all-mix;4;Blüte;Blüte 3;12;biobizz-top-max;2;ml/l;;
+biobizz-all-mix;4;Blüte;Blüte 3;12;biobizz-bio-heaven;4;ml/l;;
+biobizz-all-mix;4;Blüte;Blüte 3;12;biobizz-acti-vera;5;ml/l;;
+biobizz-all-mix;5;Blüte;Blüte 4;12;biobizz-microbes;0.4;g/l;;
+biobizz-all-mix;5;Blüte;Blüte 4;12;biobizz-bio-grow;2;ml/l;;
+biobizz-all-mix;5;Blüte;Blüte 4;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-all-mix;5;Blüte;Blüte 4;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-all-mix;5;Blüte;Blüte 4;12;biobizz-top-max;3;ml/l;;
+biobizz-all-mix;5;Blüte;Blüte 4;12;biobizz-bio-heaven;5;ml/l;;
+biobizz-all-mix;5;Blüte;Blüte 4;12;biobizz-acti-vera;5;ml/l;;
+biobizz-all-mix;6;Blüte;Blüte 5;12;biobizz-microbes;0.4;g/l;;
+biobizz-all-mix;6;Blüte;Blüte 5;12;biobizz-bio-grow;2;ml/l;;
+biobizz-all-mix;6;Blüte;Blüte 5;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-all-mix;6;Blüte;Blüte 5;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-all-mix;6;Blüte;Blüte 5;12;biobizz-top-max;3;ml/l;;
+biobizz-all-mix;6;Blüte;Blüte 5;12;biobizz-bio-heaven;5;ml/l;;
+biobizz-all-mix;6;Blüte;Blüte 5;12;biobizz-acti-vera;3;ml/l;;
+biobizz-all-mix;7;Blüte;Blüte 6;12;biobizz-microbes;0.2;g/l;;
+biobizz-all-mix;7;Blüte;Blüte 6;12;biobizz-bio-grow;2;ml/l;;
+biobizz-all-mix;7;Blüte;Blüte 6;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-all-mix;7;Blüte;Blüte 6;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-all-mix;7;Blüte;Blüte 6;12;biobizz-top-max;4;ml/l;;
+biobizz-all-mix;7;Blüte;Blüte 6;12;biobizz-bio-heaven;4;ml/l;;
+biobizz-all-mix;7;Blüte;Blüte 6;12;biobizz-acti-vera;3;ml/l;;
+biobizz-all-mix;8;Blüte;Blüte 7;12;biobizz-microbes;0.2;g/l;;
+biobizz-all-mix;8;Blüte;Blüte 7;12;biobizz-bio-grow;2;ml/l;;
+biobizz-all-mix;8;Blüte;Blüte 7;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-all-mix;8;Blüte;Blüte 7;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-all-mix;8;Blüte;Blüte 7;12;biobizz-top-max;4;ml/l;;
+biobizz-all-mix;8;Blüte;Blüte 7;12;biobizz-bio-heaven;4;ml/l;;
+biobizz-all-mix;8;Blüte;Blüte 7;12;biobizz-acti-vera;2;ml/l;;
+biobizz-all-mix;9;Blüte;Blüte 8;12;biobizz-microbes;0.2;g/l;;
+biobizz-all-mix;9;Blüte;Blüte 8;12;biobizz-bio-grow;1;ml/l;;
+biobizz-all-mix;9;Blüte;Blüte 8;12;biobizz-fish-mix;1;ml/l;biobizz-bio-grow;
+biobizz-all-mix;9;Blüte;Blüte 8;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-all-mix;9;Blüte;Blüte 8;12;biobizz-top-max;4;ml/l;;
+biobizz-all-mix;9;Blüte;Blüte 8;12;biobizz-bio-heaven;3;ml/l;;
+biobizz-all-mix;9;Blüte;Blüte 8;12;biobizz-acti-vera;1;ml/l;;
+biobizz-all-mix;10;Spülen;Blüte 9;12;;;;;Nur Wasser
+biobizz-all-mix;11;Ernte;Blüte 10;12;;;;;Ernte
+biobizz-light-mix-peat-free;0;Steckling;Anzucht;18;biobizz-root-juice;4;ml/l;;
+biobizz-light-mix-peat-free;0;Steckling;Anzucht;18;biobizz-microbes;0.4;g/l;;
+biobizz-light-mix-peat-free;0;Steckling;Anzucht;18;biobizz-bio-grow;2;ml/l;;
+biobizz-light-mix-peat-free;0;Steckling;Anzucht;18;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-light-mix-peat-free;0;Steckling;Anzucht;18;biobizz-bio-heaven;2;ml/l;;
+biobizz-light-mix-peat-free;0;Steckling;Anzucht;18;biobizz-acti-vera;2;ml/l;;
+biobizz-light-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-root-juice;4;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-microbes;0.4;g/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-bio-grow;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-bio-heaven;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-acti-vera;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-alg-a-mic;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-light-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-root-juice;2;ml/l;;
+biobizz-light-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-microbes;0.2;g/l;;
+biobizz-light-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-bio-grow;3;ml/l;;
+biobizz-light-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-fish-mix;3;ml/l;biobizz-bio-grow;
+biobizz-light-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-light-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-top-max;1;ml/l;;
+biobizz-light-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-bio-heaven;2;ml/l;;
+biobizz-light-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-acti-vera;3;ml/l;;
+biobizz-light-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-alg-a-mic;2;ml/l;;
+biobizz-light-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-root-juice;2;ml/l;;
+biobizz-light-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-microbes;0.2;g/l;;
+biobizz-light-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-bio-grow;3;ml/l;;
+biobizz-light-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-fish-mix;3;ml/l;biobizz-bio-grow;
+biobizz-light-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-light-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-top-max;1;ml/l;;
+biobizz-light-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-bio-heaven;3;ml/l;;
+biobizz-light-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-acti-vera;3;ml/l;;
+biobizz-light-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-alg-a-mic;2;ml/l;;
+biobizz-light-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-microbes;0.4;g/l;;
+biobizz-light-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-bio-grow;4;ml/l;;
+biobizz-light-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-fish-mix;4;ml/l;biobizz-bio-grow;
+biobizz-light-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-light-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-top-max;1;ml/l;;
+biobizz-light-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-bio-heaven;4;ml/l;;
+biobizz-light-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-acti-vera;4;ml/l;;
+biobizz-light-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-alg-a-mic;3;ml/l;;
+biobizz-light-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-microbes;0.4;g/l;;
+biobizz-light-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-bio-grow;4;ml/l;;
+biobizz-light-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-fish-mix;4;ml/l;biobizz-bio-grow;
+biobizz-light-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-light-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-top-max;2;ml/l;;
+biobizz-light-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-bio-heaven;4;ml/l;;
+biobizz-light-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-acti-vera;4;ml/l;;
+biobizz-light-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-alg-a-mic;3;ml/l;;
+biobizz-light-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-microbes;0.4;g/l;;
+biobizz-light-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-bio-grow;4;ml/l;;
+biobizz-light-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-fish-mix;4;ml/l;biobizz-bio-grow;
+biobizz-light-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-light-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-top-max;2;ml/l;;
+biobizz-light-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-bio-heaven;3;ml/l;;
+biobizz-light-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-acti-vera;3;ml/l;;
+biobizz-light-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-alg-a-mic;4;ml/l;;
+biobizz-light-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-microbes;0.2;g/l;;
+biobizz-light-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-bio-grow;3;ml/l;;
+biobizz-light-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-fish-mix;3;ml/l;biobizz-bio-grow;
+biobizz-light-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-light-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-top-max;3;ml/l;;
+biobizz-light-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-bio-heaven;2;ml/l;;
+biobizz-light-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-acti-vera;2;ml/l;;
+biobizz-light-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-alg-a-mic;4;ml/l;;
+biobizz-light-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-microbes;0.2;g/l;;
+biobizz-light-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-bio-grow;3;ml/l;;
+biobizz-light-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-fish-mix;3;ml/l;biobizz-bio-grow;
+biobizz-light-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-light-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-top-max;3;ml/l;;
+biobizz-light-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-bio-heaven;2;ml/l;;
+biobizz-light-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-acti-vera;2;ml/l;;
+biobizz-light-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-alg-a-mic;3;ml/l;;
+biobizz-light-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-microbes;0.2;g/l;;
+biobizz-light-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-bio-grow;2;ml/l;;
+biobizz-light-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-light-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-light-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-top-max;2;ml/l;;
+biobizz-light-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-bio-heaven;2;ml/l;;
+biobizz-light-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-acti-vera;2;ml/l;;
+biobizz-light-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-alg-a-mic;2;ml/l;;
+biobizz-light-mix-peat-free;10;Spülen;Blüte 9;12;;;;;Nur Wasser
+biobizz-light-mix-peat-free;11;Ernte;Blüte 10;12;;;;;Ernte
+biobizz-all-mix-peat-free;0;Steckling;Anzucht;18;biobizz-root-juice;4;ml/l;;
+biobizz-all-mix-peat-free;0;Steckling;Anzucht;18;biobizz-microbes;0.4;g/l;;
+biobizz-all-mix-peat-free;0;Steckling;Anzucht;18;biobizz-bio-grow;2;ml/l;;
+biobizz-all-mix-peat-free;0;Steckling;Anzucht;18;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-all-mix-peat-free;0;Steckling;Anzucht;18;biobizz-bio-heaven;2;ml/l;;
+biobizz-all-mix-peat-free;0;Steckling;Anzucht;18;biobizz-acti-vera;2;ml/l;;
+biobizz-all-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-root-juice;4;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-all-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-microbes;0.4;g/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-all-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-bio-grow;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-all-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;Dauer der Wachstumsphase frei wählbar
+biobizz-all-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-bio-heaven;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-all-mix-peat-free;1;Wachstum;Wachstum;18;biobizz-acti-vera;2;ml/l;;Dauer der Wachstumsphase frei wählbar
+biobizz-all-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-root-juice;2;ml/l;;
+biobizz-all-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-microbes;0.2;g/l;;
+biobizz-all-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-bio-grow;3;ml/l;;
+biobizz-all-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-fish-mix;3;ml/l;biobizz-bio-grow;
+biobizz-all-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-all-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-top-max;1;ml/l;;
+biobizz-all-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-bio-heaven;2;ml/l;;
+biobizz-all-mix-peat-free;2;Blüte;Blüte 1;12;biobizz-acti-vera;3;ml/l;;
+biobizz-all-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-root-juice;2;ml/l;;
+biobizz-all-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-microbes;0.2;g/l;;
+biobizz-all-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-bio-grow;3;ml/l;;
+biobizz-all-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-fish-mix;3;ml/l;biobizz-bio-grow;
+biobizz-all-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-all-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-top-max;1;ml/l;;
+biobizz-all-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-bio-heaven;3;ml/l;;
+biobizz-all-mix-peat-free;3;Blüte;Blüte 2;12;biobizz-acti-vera;3;ml/l;;
+biobizz-all-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-microbes;0.4;g/l;;
+biobizz-all-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-bio-grow;4;ml/l;;
+biobizz-all-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-fish-mix;4;ml/l;biobizz-bio-grow;
+biobizz-all-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-all-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-top-max;1;ml/l;;
+biobizz-all-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-bio-heaven;4;ml/l;;
+biobizz-all-mix-peat-free;4;Blüte;Blüte 3;12;biobizz-acti-vera;4;ml/l;;
+biobizz-all-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-microbes;0.4;g/l;;
+biobizz-all-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-bio-grow;4;ml/l;;
+biobizz-all-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-fish-mix;3;ml/l;biobizz-bio-grow;
+biobizz-all-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-all-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-top-max;2;ml/l;;
+biobizz-all-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-bio-heaven;4;ml/l;;
+biobizz-all-mix-peat-free;5;Blüte;Blüte 4;12;biobizz-acti-vera;4;ml/l;;
+biobizz-all-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-microbes;0.4;g/l;;
+biobizz-all-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-bio-grow;2;ml/l;;
+biobizz-all-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-fish-mix;3;ml/l;biobizz-bio-grow;
+biobizz-all-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-bio-bloom;4;ml/l;;
+biobizz-all-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-top-max;2;ml/l;;
+biobizz-all-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-bio-heaven;3;ml/l;;
+biobizz-all-mix-peat-free;6;Blüte;Blüte 5;12;biobizz-acti-vera;3;ml/l;;
+biobizz-all-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-microbes;0.2;g/l;;
+biobizz-all-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-bio-grow;2;ml/l;;
+biobizz-all-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-all-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-all-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-top-max;3;ml/l;;
+biobizz-all-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-bio-heaven;2;ml/l;;
+biobizz-all-mix-peat-free;7;Blüte;Blüte 6;12;biobizz-acti-vera;2;ml/l;;
+biobizz-all-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-microbes;0.2;g/l;;
+biobizz-all-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-bio-grow;2;ml/l;;
+biobizz-all-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-all-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-bio-bloom;3;ml/l;;
+biobizz-all-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-top-max;3;ml/l;;
+biobizz-all-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-bio-heaven;2;ml/l;;
+biobizz-all-mix-peat-free;8;Blüte;Blüte 7;12;biobizz-acti-vera;2;ml/l;;
+biobizz-all-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-microbes;0.2;g/l;;
+biobizz-all-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-bio-grow;2;ml/l;;
+biobizz-all-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-fish-mix;2;ml/l;biobizz-bio-grow;
+biobizz-all-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-bio-bloom;2;ml/l;;
+biobizz-all-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-top-max;2;ml/l;;
+biobizz-all-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-bio-heaven;2;ml/l;;
+biobizz-all-mix-peat-free;9;Blüte;Blüte 8;12;biobizz-acti-vera;2;ml/l;;
+biobizz-all-mix-peat-free;10;Spülen;Blüte 9;12;;;;;Nur Wasser
+biobizz-all-mix-peat-free;11;Ernte;Blüte 10;12;;;;;Ernte

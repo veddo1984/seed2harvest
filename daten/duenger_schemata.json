@@ -1,0 +1,3094 @@
+{
+  "meta": {
+    "beschreibung": "Hersteller-Düngeschemata pro Woche (Hesi, BioBizz)",
+    "stand": "2026-12-01",
+    "hinweis": "Angaben laut Hersteller-/Händlerseiten, nicht unabhängig geprüft. null = nicht veröffentlicht oder nicht gefunden. Mengen pro Liter Gießwasser.",
+    "anzahl": 7
+  },
+  "schemata": [
+    {
+      "id": "hesi-erde",
+      "name": "Hesi Erde",
+      "hersteller": "Hesi",
+      "substrat": "Erde",
+      "stand": "Hesi-Zuchtschema 2022 (über Händlerseiten)",
+      "einheit_basis": "ml pro Liter Gießwasser (Original: ml pro 10 l)",
+      "hinweis": "Wurzel-Complex 1–2×/Woche, PowerZyme 1–2×/Woche, Boost ab Blüte 4 1–2×/Woche; Dünger bei jedem Gießen.",
+      "autoflower_hinweis": "Hesi bietet kein eigenes Autoflower-Schema",
+      "wochen": [
+        {
+          "woche_nr": 0,
+          "phase": "Steckling",
+          "label": "Steckling/Sämling",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-tnt-complex",
+              "menge": 2.5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-wurzel-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 1,
+          "phase": "Wachstum",
+          "label": "Wachstum 1",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-tnt-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-wurzel-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 2,
+          "phase": "Wachstum",
+          "label": "Wachstum 2",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-tnt-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-wurzel-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": "Woche kann bei längerer Wachstumsphase wiederholt werden"
+        },
+        {
+          "woche_nr": 3,
+          "phase": "Blüte",
+          "label": "Blüte 1",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-blueh-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-wurzel-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": "Boost einmalig zu Blütebeginn"
+        },
+        {
+          "woche_nr": 4,
+          "phase": "Blüte",
+          "label": "Blüte 2",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-blueh-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 5,
+          "phase": "Blüte",
+          "label": "Blüte 3",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-blueh-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 6,
+          "phase": "Blüte",
+          "label": "Blüte 4",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-blueh-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-phosphor-plus",
+              "menge": 2.5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 7,
+          "phase": "Blüte",
+          "label": "Blüte 5",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-blueh-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-phosphor-plus",
+              "menge": 2.5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 8,
+          "phase": "Blüte",
+          "label": "Blüte 6",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-blueh-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-phosphor-plus",
+              "menge": 2.5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 9,
+          "phase": "Blüte",
+          "label": "Blüte 7",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-blueh-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-phosphor-plus",
+              "menge": 2.5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 10,
+          "phase": "Spülen",
+          "label": "Blüte 8",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [],
+          "hinweis": "Nur klares Wasser (spülen)"
+        }
+      ],
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema",
+        "https://cdn.shopify.com/s/files/1/1394/1353/files/HESI_Soil_Grow_Schedule.pdf"
+      ]
+    },
+    {
+      "id": "hesi-coco",
+      "name": "Hesi Coco",
+      "hersteller": "Hesi",
+      "substrat": "Coco",
+      "stand": "Hesi-Zuchtschema 2022 (über Händlerseiten)",
+      "einheit_basis": "ml pro Liter Gießwasser (Original: ml pro 10 l)",
+      "hinweis": "Wurzel-Complex 1–2×/Woche, PowerZyme 1–2×/Woche, Boost ab Blüte 4 1–2×/Woche; Dünger bei jedem Gießen. EC Blüte 1,6–2,2 mS/cm (Händlerangabe).",
+      "autoflower_hinweis": "Hesi bietet kein eigenes Autoflower-Schema",
+      "wochen": [
+        {
+          "woche_nr": 0,
+          "phase": "Steckling",
+          "label": "Steckling/Sämling",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-tnt-complex",
+              "menge": 2.5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-wurzel-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 1,
+          "phase": "Wachstum",
+          "label": "Wachstum 1",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-tnt-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-wurzel-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 2,
+          "phase": "Wachstum",
+          "label": "Wachstum 2",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-tnt-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-wurzel-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": "Woche kann bei längerer Wachstumsphase wiederholt werden"
+        },
+        {
+          "woche_nr": 3,
+          "phase": "Blüte",
+          "label": "Blüte 1",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-coco",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-wurzel-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": "Boost einmalig zu Blütebeginn"
+        },
+        {
+          "woche_nr": 4,
+          "phase": "Blüte",
+          "label": "Blüte 2",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-coco",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 5,
+          "phase": "Blüte",
+          "label": "Blüte 3",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-coco",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 6,
+          "phase": "Blüte",
+          "label": "Blüte 4",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-coco",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-pk-13-14",
+              "menge": 0.25,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 7,
+          "phase": "Blüte",
+          "label": "Blüte 5",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-coco",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-pk-13-14",
+              "menge": 0.5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 8,
+          "phase": "Blüte",
+          "label": "Blüte 6",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-coco",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-pk-13-14",
+              "menge": 0.75,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 9,
+          "phase": "Blüte",
+          "label": "Blüte 7",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-coco",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-pk-13-14",
+              "menge": 1.5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 10,
+          "phase": "Spülen",
+          "label": "Blüte 8",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [],
+          "hinweis": "Nur klares Wasser (spülen)"
+        }
+      ],
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema",
+        "https://cdn.shopify.com/s/files/1/1394/1353/files/HESI_Coco_Grow_Schedule.pdf"
+      ]
+    },
+    {
+      "id": "hesi-hydro",
+      "name": "Hesi Hydro",
+      "hersteller": "Hesi",
+      "substrat": "Hydro",
+      "stand": "Hesi-Zuchtschema 2022 (über Händlerseiten)",
+      "einheit_basis": "ml pro Liter Gießwasser (Original: ml pro 10 l)",
+      "hinweis": "Wurzel-Complex 1–2×/Woche, PowerZyme 1–2×/Woche, Boost ab Blüte 4 1–2×/Woche; Dünger bei jedem Gießen. pH 5,8–6,2; EC Wachstum bis 1,5, Blüte 1,6–2,2 mS/cm (Händlerangabe).",
+      "autoflower_hinweis": "Hesi bietet kein eigenes Autoflower-Schema",
+      "wochen": [
+        {
+          "woche_nr": 0,
+          "phase": "Steckling",
+          "label": "Steckling/Sämling",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-hydro-wuchs",
+              "menge": 2.5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-wurzel-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 1,
+          "phase": "Wachstum",
+          "label": "Wachstum 1",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-hydro-wuchs",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-wurzel-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 2,
+          "phase": "Wachstum",
+          "label": "Wachstum 2",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-hydro-wuchs",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-wurzel-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": "Woche kann bei längerer Wachstumsphase wiederholt werden"
+        },
+        {
+          "woche_nr": 3,
+          "phase": "Blüte",
+          "label": "Blüte 1",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-hydro-bluete",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-wurzel-complex",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": "Boost einmalig zu Blütebeginn"
+        },
+        {
+          "woche_nr": 4,
+          "phase": "Blüte",
+          "label": "Blüte 2",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-hydro-bluete",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 5,
+          "phase": "Blüte",
+          "label": "Blüte 3",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-hydro-bluete",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 6,
+          "phase": "Blüte",
+          "label": "Blüte 4",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-hydro-bluete",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-pk-13-14",
+              "menge": 0.25,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 7,
+          "phase": "Blüte",
+          "label": "Blüte 5",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-hydro-bluete",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-pk-13-14",
+              "menge": 0.5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 8,
+          "phase": "Blüte",
+          "label": "Blüte 6",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-hydro-bluete",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-pk-13-14",
+              "menge": 0.75,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 9,
+          "phase": "Blüte",
+          "label": "Blüte 7",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "hesi-hydro-bluete",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-powerzyme",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-supervit",
+              "menge": 1,
+              "einheit": "Tropfen/4,5 l"
+            },
+            {
+              "duenger_id": "hesi-pk-13-14",
+              "menge": 1.5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "hesi-boost",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 10,
+          "phase": "Spülen",
+          "label": "Blüte 8",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [],
+          "hinweis": "Nur klares Wasser (spülen)"
+        }
+      ],
+      "quellen": [
+        "https://www.growamrhein.de/blogs/news/hesi-duengeschema-erde-coco-hydro",
+        "https://seedsupplier.de/blogs/seed-supplier-academy/hesi-duengeschema"
+      ]
+    },
+    {
+      "id": "biobizz-light-mix",
+      "name": "BioBizz Light·Mix / Coco·Mix",
+      "hersteller": "BioBizz",
+      "substrat": "Erde (vorgedüngt leicht) / Coco",
+      "stand": "Nutrient Schedule 2020",
+      "einheit_basis": "ml pro Liter (Microbes g/l)",
+      "hinweis": "Fish·Mix ist Alternative zu Bio·Grow (nicht beides); zur Blüte auf Bio·Grow wechseln. Microbes 1×/Woche, bei hohem Bedarf 2×. Blattspray (Alg·A·Mic, Acti·Vera, Fish·Mix) 1–3×/Woche bis Blüte 2. Lichtstunden sind Standardwerte, nicht vom Hersteller.",
+      "autoflower_hinweis": null,
+      "wochen": [
+        {
+          "woche_nr": 0,
+          "phase": "Steckling",
+          "label": "Anzucht",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 1,
+          "phase": "Wachstum",
+          "label": "Wachstum",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": "Dauer der Wachstumsphase frei wählbar"
+        },
+        {
+          "woche_nr": 2,
+          "phase": "Blüte",
+          "label": "Blüte 1",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 3,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 3,
+          "phase": "Blüte",
+          "label": "Blüte 2",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 4,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 4,
+          "phase": "Blüte",
+          "label": "Blüte 3",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 4,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 3,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 5,
+          "phase": "Blüte",
+          "label": "Blüte 4",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 4,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 3,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 6,
+          "phase": "Blüte",
+          "label": "Blüte 5",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 4,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 7,
+          "phase": "Blüte",
+          "label": "Blüte 6",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 4,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 8,
+          "phase": "Blüte",
+          "label": "Blüte 7",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 3,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 9,
+          "phase": "Blüte",
+          "label": "Blüte 8",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 1,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 10,
+          "phase": "Spülen",
+          "label": "Blüte 9",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [],
+          "hinweis": "Nur Wasser"
+        },
+        {
+          "woche_nr": 11,
+          "phase": "Ernte",
+          "label": "Blüte 10",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [],
+          "hinweis": "Ernte"
+        }
+      ],
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf"
+      ]
+    },
+    {
+      "id": "biobizz-all-mix",
+      "name": "BioBizz All·Mix",
+      "hersteller": "BioBizz",
+      "substrat": "Erde (stark vorgedüngt)",
+      "stand": "Nutrient Schedule 2020",
+      "einheit_basis": "ml pro Liter (Microbes g/l)",
+      "hinweis": "Fish·Mix ist Alternative zu Bio·Grow (nicht beides); zur Blüte auf Bio·Grow wechseln. Microbes 1×/Woche, bei hohem Bedarf 2×. Blattspray (Alg·A·Mic, Acti·Vera, Fish·Mix) 1–3×/Woche bis Blüte 2. Lichtstunden sind Standardwerte, nicht vom Hersteller.",
+      "autoflower_hinweis": null,
+      "wochen": [
+        {
+          "woche_nr": 0,
+          "phase": "Steckling",
+          "label": "Anzucht",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 1,
+          "phase": "Wachstum",
+          "label": "Wachstum",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": "Dauer der Wachstumsphase frei wählbar"
+        },
+        {
+          "woche_nr": 2,
+          "phase": "Blüte",
+          "label": "Blüte 1",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 3,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 3,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 3,
+          "phase": "Blüte",
+          "label": "Blüte 2",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 4,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 4,
+          "phase": "Blüte",
+          "label": "Blüte 3",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 5,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 5,
+          "phase": "Blüte",
+          "label": "Blüte 4",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 5,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 6,
+          "phase": "Blüte",
+          "label": "Blüte 5",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 5,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 3,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 7,
+          "phase": "Blüte",
+          "label": "Blüte 6",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 3,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 8,
+          "phase": "Blüte",
+          "label": "Blüte 7",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 9,
+          "phase": "Blüte",
+          "label": "Blüte 8",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 1,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 1,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 10,
+          "phase": "Spülen",
+          "label": "Blüte 9",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [],
+          "hinweis": "Nur Wasser"
+        },
+        {
+          "woche_nr": 11,
+          "phase": "Ernte",
+          "label": "Blüte 10",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [],
+          "hinweis": "Ernte"
+        }
+      ],
+      "quellen": [
+        "https://www.biobizz.com/wp-content/uploads/2020/01/Nutrient-Schedule-EN-2020.pdf"
+      ]
+    },
+    {
+      "id": "biobizz-light-mix-peat-free",
+      "name": "BioBizz Light·Mix Peat Free",
+      "hersteller": "BioBizz",
+      "substrat": "Erde torffrei",
+      "stand": "Nutrient Schedule Peat Free 2025",
+      "einheit_basis": "ml pro Liter (Microbes g/l)",
+      "hinweis": "Fish·Mix ist Alternative zu Bio·Grow (nicht beides); zur Blüte auf Bio·Grow wechseln. Microbes 1×/Woche, bei hohem Bedarf 2×. Blattspray (Alg·A·Mic, Acti·Vera, Fish·Mix) 1–3×/Woche bis Blüte 2. Lichtstunden sind Standardwerte, nicht vom Hersteller.",
+      "autoflower_hinweis": null,
+      "wochen": [
+        {
+          "woche_nr": 0,
+          "phase": "Steckling",
+          "label": "Anzucht",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 1,
+          "phase": "Wachstum",
+          "label": "Wachstum",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": "Dauer der Wachstumsphase frei wählbar"
+        },
+        {
+          "woche_nr": 2,
+          "phase": "Blüte",
+          "label": "Blüte 1",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 3,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 3,
+          "phase": "Blüte",
+          "label": "Blüte 2",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 3,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 4,
+          "phase": "Blüte",
+          "label": "Blüte 3",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 4,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 3,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 5,
+          "phase": "Blüte",
+          "label": "Blüte 4",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 4,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 3,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 6,
+          "phase": "Blüte",
+          "label": "Blüte 5",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 4,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 4,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 7,
+          "phase": "Blüte",
+          "label": "Blüte 6",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 3,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 4,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 8,
+          "phase": "Blüte",
+          "label": "Blüte 7",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 3,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 3,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 9,
+          "phase": "Blüte",
+          "label": "Blüte 8",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-alg-a-mic",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 10,
+          "phase": "Spülen",
+          "label": "Blüte 9",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [],
+          "hinweis": "Nur Wasser"
+        },
+        {
+          "woche_nr": 11,
+          "phase": "Ernte",
+          "label": "Blüte 10",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [],
+          "hinweis": "Ernte"
+        }
+      ],
+      "quellen": [
+        "https://biobizz.com/wp-content/uploads/2025/05/Nutrient-Schedule-EN-PF-2025.pdf"
+      ]
+    },
+    {
+      "id": "biobizz-all-mix-peat-free",
+      "name": "BioBizz All·Mix Peat Free",
+      "hersteller": "BioBizz",
+      "substrat": "Erde torffrei (stark vorgedüngt)",
+      "stand": "Nutrient Schedule Peat Free 2025",
+      "einheit_basis": "ml pro Liter (Microbes g/l)",
+      "hinweis": "Fish·Mix ist Alternative zu Bio·Grow (nicht beides); zur Blüte auf Bio·Grow wechseln. Microbes 1×/Woche, bei hohem Bedarf 2×. Blattspray (Alg·A·Mic, Acti·Vera, Fish·Mix) 1–3×/Woche bis Blüte 2. Lichtstunden sind Standardwerte, nicht vom Hersteller.",
+      "autoflower_hinweis": null,
+      "wochen": [
+        {
+          "woche_nr": 0,
+          "phase": "Steckling",
+          "label": "Anzucht",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 1,
+          "phase": "Wachstum",
+          "label": "Wachstum",
+          "licht_h": 18,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": "Dauer der Wachstumsphase frei wählbar"
+        },
+        {
+          "woche_nr": 2,
+          "phase": "Blüte",
+          "label": "Blüte 1",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 3,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 3,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 3,
+          "phase": "Blüte",
+          "label": "Blüte 2",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-root-juice",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 3,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 3,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 4,
+          "phase": "Blüte",
+          "label": "Blüte 3",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 4,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 1,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 4,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 5,
+          "phase": "Blüte",
+          "label": "Blüte 4",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 3,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 4,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 6,
+          "phase": "Blüte",
+          "label": "Blüte 5",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.4,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 3,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 4,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 3,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 7,
+          "phase": "Blüte",
+          "label": "Blüte 6",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 8,
+          "phase": "Blüte",
+          "label": "Blüte 7",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 3,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 9,
+          "phase": "Blüte",
+          "label": "Blüte 8",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [
+            {
+              "duenger_id": "biobizz-microbes",
+              "menge": 0.2,
+              "einheit": "g/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-grow",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-fish-mix",
+              "menge": 2,
+              "einheit": "ml/l",
+              "alternative_zu": "biobizz-bio-grow"
+            },
+            {
+              "duenger_id": "biobizz-bio-bloom",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-top-max",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-bio-heaven",
+              "menge": 2,
+              "einheit": "ml/l"
+            },
+            {
+              "duenger_id": "biobizz-acti-vera",
+              "menge": 2,
+              "einheit": "ml/l"
+            }
+          ],
+          "hinweis": null
+        },
+        {
+          "woche_nr": 10,
+          "phase": "Spülen",
+          "label": "Blüte 9",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [],
+          "hinweis": "Nur Wasser"
+        },
+        {
+          "woche_nr": 11,
+          "phase": "Ernte",
+          "label": "Blüte 10",
+          "licht_h": 12,
+          "ec_ms_cm": null,
+          "gaben": [],
+          "hinweis": "Ernte"
+        }
+      ],
+      "quellen": [
+        "https://biobizz.com/wp-content/uploads/2025/05/Nutrient-Schedule-EN-PF-2025.pdf"
+      ]
+    }
+  ]
+}
