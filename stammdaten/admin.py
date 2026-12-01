@@ -76,7 +76,7 @@ class HoeheFilter(admin.SimpleListFilter):
     parameter_name = "hoehe"
 
     def lookups(self, request, model_admin):
-        return [("cm", "in cm angegeben"), ("text", "nur als Text (z. B. „mittel“)"), ("keine", "keine Angabe")]
+        return [("cm", "in cm angegeben"), ("text", "nur Text oder Höhenklasse"), ("keine", "keine Angabe")]
 
     def queryset(self, request, queryset):
         from django.db.models import Q
@@ -84,9 +84,9 @@ class HoeheFilter(admin.SimpleListFilter):
         if self.value() == "cm":
             return queryset.filter(cm)
         if self.value() == "text":
-            return queryset.exclude(cm).exclude(hoehe_hinweis="")
+            return queryset.exclude(cm).exclude(hoehe_hinweis="", hoehe_kategorie="")
         if self.value() == "keine":
-            return queryset.exclude(cm).filter(hoehe_hinweis="")
+            return queryset.exclude(cm).filter(hoehe_hinweis="", hoehe_kategorie="")
         return queryset
 
 
@@ -95,7 +95,7 @@ class SorteAdmin(StammdatenAdmin):
     resource_classes = [r.SorteResource, r.SorteKatalogResource]
     list_display = ("name", "hersteller", "auto", "feminisiert", "herkunft", "dauer_anzeige", "hoehe_anzeige",
                     "thc_max_prozent", "rosin_tauglichkeit", "hat_details", "aktiv")
-    list_filter = ("hersteller", "auto", "feminisiert", "regulaer", "herkunft", HoeheFilter, "hat_details", "aktiv")
+    list_filter = ("hersteller", "auto", "feminisiert", "regulaer", "herkunft", HoeheFilter, "hoehe_kategorie", "hat_details", "aktiv")
     search_fields = ("name", "slug", "genetik", "hersteller__name")
     list_editable = ("aktiv",)
     fieldsets = (
@@ -104,7 +104,7 @@ class SorteAdmin(StammdatenAdmin):
         ("Genetik", {"fields": ("genetik", "herkunft", "dominanz", ("indica_prozent", "sativa_prozent"))}),
         ("Dauer und Wuchs", {"fields": (
             "bluetedauer_tage", ("dauer_tage_min", "dauer_tage_max", "dauer_bezug"),
-            ("max_hoehe_indoor_cm", "max_hoehe_outdoor_cm"), "hoehe_hinweis",
+            ("max_hoehe_indoor_cm", "max_hoehe_outdoor_cm"), ("hoehe_hinweis", "hoehe_kategorie"),
             ("ertrag_indoor_g_m2", "ertrag_outdoor_g_pflanze"))}),
         ("Wirkung und Aroma", {"fields": (("thc_min_prozent", "thc_max_prozent"), "geschmack", "terpene")}),
         ("Rosin", {"fields": ("rosin_tauglichkeit", "rosin_ist_einschaetzung", "rosin_begruendung")}),
@@ -117,7 +117,7 @@ class SorteAdmin(StammdatenAdmin):
         werte = [f"{v} cm" if v else "–" for v in (obj.max_hoehe_indoor_cm, obj.max_hoehe_outdoor_cm)]
         if obj.max_hoehe_indoor_cm or obj.max_hoehe_outdoor_cm:
             return " / ".join(werte)
-        return obj.hoehe_hinweis or "–"
+        return obj.hoehe_hinweis or (obj.hoehe_kategorie and f"Klasse: {obj.hoehe_kategorie}") or "–"
 
     @admin.display(description="Dauer (Tage)")
     def dauer_anzeige(self, obj):

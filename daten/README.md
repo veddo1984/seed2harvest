@@ -5,8 +5,8 @@ Stand: 01.12.2026 · Breeder: Ethos Genetics, Humboldt Seed Company, Anesia Seed
 ## Dateien
 | Datei | Inhalt |
 |---|---|
-| `sorten_stammdaten.json` / `.csv` | 51 ausgewählte, aktuelle Sorten mit allen Detailfeldern (Seed-Daten für die API) |
-| `sorten_katalog_komplett.json` / `.csv` | Alle 390 Sorten der drei Breeder mit Basisdaten (Name, Auto, Fem/Reg, Herkunft, Blütedauer) |
+| `sorten_stammdaten.json` / `.csv` | Aktuell erhältliche Sorten mit allen Detailfeldern (Seed-Daten für die API) |
+| `sorten_katalog_komplett.json` / `.csv` | Alle Sorten der drei Breeder (aktuell 399) mit Basisdaten (Name, Auto, Fem/Reg, Herkunft, Blütedauer) |
 
 Die CSV-Dateien sind UTF-8 mit `;` als Trennzeichen, damit Excel sie direkt öffnet. Listen (Geschmack, Terpene, Quellen) sind mit `|` getrennt.
 Die `id` ist ein stabiler Slug (`breeder-sortenname`) und in beiden Dateien gleich, damit sich Details und Katalog verknüpfen lassen.
@@ -16,6 +16,7 @@ Die `id` ist ein stabiler Slug (`breeder-sortenname`) und in beiden Dateien glei
 - `genetik`: Kreuzung, `dominanz`, `indica_prozent` / `sativa_prozent`
 - `dauer_tage_min` / `dauer_tage_max` mit `dauer_bezug`: bei Photoperioden = Blüte, bei Autos = Samen bis Ernte
 - `max_hoehe_indoor_cm` / `max_hoehe_outdoor_cm` plus `hoehe_hinweis` als Text, wenn der Breeder nur „mittel“ o. ä. angibt
+- `hoehe_kategorie`: klein / mittel / mittel-hoch / hoch. Wird aus der cm-Angabe abgeleitet (indoor ≤100 cm klein, ≤150 cm mittel, sonst hoch), sonst aus dem Hinweistext. Leer, wenn nichts bekannt ist
 - `ertrag_indoor_g_m2`, `ertrag_outdoor_g_pflanze`, `thc_min_prozent`, `thc_max_prozent`
 - `geschmack`, `terpene` (Listen)
 - `rosin_tauglichkeit` (1–10), `rosin_ist_einschaetzung` (immer true), `rosin_begruendung`
@@ -34,11 +35,17 @@ Autoflower sind tendenziell etwas niedriger eingestuft.
 - Alle Werte stammen aus Breeder- oder Shop-Beschreibungen und sind nicht unabhängig geprüft. THC-Angaben sind oft Marketing-Höchstwerte.
 - Für Humboldt stammen viele Werte aus dem offiziellen Katalog. Die Blütedauer bezieht sich dort auf den Outdoor-Anbau in Kalifornien.
 - Ethos gibt den Ertrag in g/sq ft an. Ich habe den Höchstwert in g/m² umgerechnet (×10,76).
-- Höhenangaben gibt es vor allem bei Anesia. Ethos und Humboldt nennen meist nur „mittel“ oder „hoch“.
+- Höhenangaben in cm gibt es fast nur bei Anesia (62 von 68 Sorten). Ethos und Humboldt veröffentlichen keine cm-Werte, nur Beschreibungen wie „mittel“ oder „hoch“.
+- Stand Detaildatei: 245 Sorten (Humboldt 100, Anesia 68, Ethos 77), davon 52 Autos. Die übrigen Katalogsorten sind meist reguläre Samen, ältere Sorten oder Sorten ohne veröffentlichte Daten.
+
+## Annahme bei Höhen
+SeedFinder nennt oft zwei Höhenbereiche ohne Zuordnung, z. B. 120–150 cm und 150–200 cm. Den kleineren Bereich habe ich als Indoor-, den größeren als Outdoor-Höhe übernommen, jeweils mit dem Höchstwert.
+- Humboldt-Werte stammen jetzt größtenteils direkt von humboldtseedcompany.com. „Wash bis 3 %“ ist dort ein Standard-Hinweis des Breeders.
 
 ## Quellen
 - SeedFinder Breeder-Listen: https://seedfinder.eu/en/database/breeder/ethos-genetics · https://seedfinder.eu/de/database/breeder/humboldt-seed-company · https://seedfinder.eu/en/database/breeder/anesia-seeds
 - Humboldt Seed Company Katalog: https://humboldtseedcompany.com/wp-content/uploads/2019/12/CATALOGUE-single-sheet_26-PROOF-2.pdf
+- Humboldt Seed Company Produktseiten: https://humboldtseedcompany.com/
 - Zamnesia (Anesia Seeds): https://www.zamnesia.com/35-cannabissamen/511-anesia-seeds
 - Einzelquellen pro Sorte im Feld `quellen`
 
@@ -97,6 +104,10 @@ Pro Schema: `wochen[]` mit `woche_nr` (fortlaufend ab 0), `phase` (Steckling/Wac
 - VIVOSUN: 7 Lampen mit belastbaren Daten (VS1000, VS2000, VSFL4300, VSFL6450, AeroLight 320/350/850 W). Die übrigen Leistungsstufen (z. B. AeroLight 120/180/240/550 W) stehen auf den Shopseiten ohne eigene Daten. Bei den VSFL-Bars fehlen Gewicht, Lebensdauer und IP-Schutz, beim VSFL4300 auch die Maße
 - Hesi: Das offizielle PDF war nicht lesbar. Die Wochenwerte stammen von zwei Händlerseiten, die übereinstimmend das Hesi-Schema 2022 wiedergeben. NPK fehlt für Hesi Coco, Hydro Wuchs/Blüte, Wurzel-Complex, PowerZyme und SuperVit
 - BioBizz: Wochenwerte direkt aus den Hersteller-PDFs. Fish·Mix-NPK (4-0-3) stammt von einem US-Händler. Das EU-Etikett kann abweichen
+
+## Annahme bei Höhen
+SeedFinder nennt oft zwei Höhenbereiche ohne Zuordnung, z. B. 120–150 cm und 150–200 cm. Den kleineren Bereich habe ich als Indoor-, den größeren als Outdoor-Höhe übernommen, jeweils mit dem Höchstwert.
+- Humboldt-Werte stammen jetzt größtenteils direkt von humboldtseedcompany.com. „Wash bis 3 %“ ist dort ein Standard-Hinweis des Breeders.
 
 ## Quellen Hardware und Dünger
 - AC Infinity: https://acinfinity.com/blog/best-led-grow-lights-how-to-choose-the-right-ac-infinity-grow-light/ · https://acinfinity.com/cloudlab-422-advance-grow-tent-2x2-thickest-poles-and-canvas-24-x-24-x-48/ · https://www.sylvane.com/products/ac-infinity-ionframe-evo-commercial-led-grow-light · https://trimleaf.com/collections/ac-infinity-cloudlab

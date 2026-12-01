@@ -105,7 +105,8 @@ class StammdatenLadenTests(TestCase):
         if not (settings.STAMMDATEN_DIR / "sorten_stammdaten.csv").exists():
             self.skipTest("Stammdaten-Ordner nicht gefunden")
         call_command("stammdaten_laden", verbosity=0)
-        self.assertEqual(Sorte.objects.filter(hat_details=True).count(), 51)
+        zeilen = (settings.STAMMDATEN_DIR / "sorten_stammdaten.csv").read_text(encoding="utf-8-sig").strip().splitlines()
+        self.assertEqual(Sorte.objects.filter(hat_details=True).count(), len(zeilen) - 1)
         self.assertGreater(SchemaGabe.objects.count(), 400)
 
 

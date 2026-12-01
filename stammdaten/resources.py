@@ -159,7 +159,7 @@ class HerstellerResource(StammdatenResource):
 
 DETAIL_SPALTEN = ["slug", "name", "hersteller", "auto", "feminisiert", "regulaer", "genetik", "dominanz",
                   "indica_prozent", "sativa_prozent", "dauer_tage_min", "dauer_tage_max", "dauer_bezug",
-                  "max_hoehe_indoor_cm", "max_hoehe_outdoor_cm", "hoehe_hinweis", "ertrag_indoor_g_m2",
+                  "max_hoehe_indoor_cm", "max_hoehe_outdoor_cm", "hoehe_hinweis", "hoehe_kategorie", "ertrag_indoor_g_m2",
                   "ertrag_outdoor_g_pflanze", "thc_min_prozent", "thc_max_prozent", "geschmack", "terpene",
                   "rosin_tauglichkeit", "rosin_ist_einschaetzung", "rosin_begruendung", "bild_url",
                   "bild_lizenz", "quellen", "hinweis", "aktiv"]

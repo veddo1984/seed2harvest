@@ -2,7 +2,7 @@
   "meta": {
     "beschreibung": "Vollständiger Sortenkatalog der drei Breeder (Basisdaten von SeedFinder)",
     "stand": "2026-12-01",
-    "anzahl": 390,
+    "anzahl": 399,
     "hinweis": "bluetedauer_tage wie bei SeedFinder gelistet; bei Autos meist Gesamtdauer. Details zu Sorten mit hat_details=true in sorten_stammdaten.json."
   },
   "sorten": [
@@ -29,7 +29,7 @@
       "nur_klon": false,
       "herkunft": "Indica",
       "bluetedauer_tage": 56,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -42,7 +42,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 65,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -81,7 +81,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -94,7 +94,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -120,7 +120,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 70,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -133,7 +133,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 70,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -146,7 +146,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 74,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -185,7 +185,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -198,7 +198,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 70,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -211,7 +211,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -237,7 +237,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 77,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -250,7 +250,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 74,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -263,7 +263,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -302,7 +302,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 55,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -328,7 +328,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -393,7 +393,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -432,7 +432,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -458,7 +458,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -510,7 +510,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -523,7 +523,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -562,7 +562,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -588,7 +588,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -627,7 +627,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 53,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -653,7 +653,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -705,7 +705,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -757,7 +757,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -783,7 +783,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -848,7 +848,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -900,7 +900,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 77,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -939,7 +939,7 @@
       "nur_klon": false,
       "herkunft": "Indica",
       "bluetedauer_tage": 56,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1043,7 +1043,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1134,7 +1134,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1329,7 +1329,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1368,7 +1368,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1433,7 +1433,7 @@
       "nur_klon": false,
       "herkunft": "Sativa",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1446,7 +1446,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1459,7 +1459,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 64,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1472,7 +1472,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1485,7 +1485,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 81,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1537,7 +1537,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 53,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1563,7 +1563,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1576,7 +1576,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1615,7 +1615,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1667,7 +1667,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1719,7 +1719,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1745,7 +1745,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1758,7 +1758,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1771,7 +1771,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 68,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1784,7 +1784,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1823,7 +1823,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 58,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1836,7 +1836,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/anesia-seeds"
     },
     {
@@ -1875,7 +1875,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -1888,7 +1888,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -1901,7 +1901,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -1927,7 +1927,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 75,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -1940,7 +1940,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -1953,7 +1953,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -1966,7 +1966,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -1979,7 +1979,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2018,7 +2018,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 74,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2031,7 +2031,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 81,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2057,7 +2057,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2070,7 +2070,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2083,7 +2083,7 @@
       "nur_klon": false,
       "herkunft": "unbekannt",
       "bluetedauer_tage": 70,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2109,7 +2109,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 61,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2135,7 +2135,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2161,7 +2161,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2187,7 +2187,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2213,7 +2213,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 56,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2252,7 +2252,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2265,7 +2265,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2330,7 +2330,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2356,7 +2356,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2369,7 +2369,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 70,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2395,7 +2395,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2434,7 +2434,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2473,7 +2473,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 53,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2525,7 +2525,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 90,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2551,7 +2551,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2577,7 +2577,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 56,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2603,7 +2603,7 @@
       "nur_klon": false,
       "herkunft": "unbekannt",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2655,7 +2655,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2720,7 +2720,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2746,7 +2746,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 70,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2785,7 +2785,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 55,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2798,7 +2798,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 70,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2811,7 +2811,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 65,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2824,7 +2824,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2837,7 +2837,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 56,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2850,7 +2850,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2889,7 +2889,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2915,7 +2915,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2928,7 +2928,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 75,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2967,7 +2967,7 @@
       "nur_klon": false,
       "herkunft": "unbekannt",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -2980,7 +2980,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3019,7 +3019,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 62,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3032,7 +3032,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3045,7 +3045,7 @@
       "nur_klon": false,
       "herkunft": "unbekannt",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3097,7 +3097,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 80,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3110,7 +3110,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 80,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3136,7 +3136,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 55,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3149,7 +3149,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3162,7 +3162,7 @@
       "nur_klon": false,
       "herkunft": "unbekannt",
       "bluetedauer_tage": 56,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3188,7 +3188,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3201,7 +3201,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 56,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3214,7 +3214,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 75,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3266,7 +3266,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 65,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3318,7 +3318,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3344,7 +3344,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3468,13 +3468,13 @@
       "id": "ethos-genetics-voila",
       "name": "Voilà",
       "breeder": "Ethos Genetics",
-      "auto": false,
+      "auto": true,
       "feminisiert": true,
       "regulaer": false,
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 74,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3500,7 +3500,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3513,7 +3513,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3552,7 +3552,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 90,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3578,7 +3578,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/en/database/breeder/ethos-genetics"
     },
     {
@@ -3591,7 +3591,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 55,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3604,7 +3604,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 90,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3612,12 +3612,12 @@
       "name": "Apple Blossom",
       "breeder": "Humboldt Seed Company",
       "auto": false,
-      "feminisiert": false,
+      "feminisiert": true,
       "regulaer": true,
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3682,7 +3682,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3695,7 +3695,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 81,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3734,7 +3734,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3747,7 +3747,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 53,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3773,7 +3773,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3786,7 +3786,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 67,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3794,12 +3794,12 @@
       "name": "California Octane",
       "breeder": "Humboldt Seed Company",
       "auto": false,
-      "feminisiert": false,
+      "feminisiert": true,
       "regulaer": true,
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3812,7 +3812,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3825,7 +3825,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 70,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3838,7 +3838,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3864,7 +3864,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 90,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3877,8 +3877,21 @@
       "nur_klon": false,
       "herkunft": "Sativa",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
+    },
+    {
+      "id": "humboldt-seed-company-cheese-danish",
+      "name": "Cheese Danish",
+      "breeder": "Humboldt Seed Company",
+      "auto": false,
+      "feminisiert": true,
+      "regulaer": false,
+      "nur_klon": false,
+      "herkunft": "Hybrid",
+      "bluetedauer_tage": 55,
+      "hat_details": true,
+      "quelle": "https://humboldtseedcompany.com/cheese-danish-feminized/"
     },
     {
       "id": "humboldt-seed-company-chicken-n-wafflez",
@@ -3890,7 +3903,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3903,8 +3916,21 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 80,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
+    },
+    {
+      "id": "humboldt-seed-company-cob-salad",
+      "name": "Cob Salad",
+      "breeder": "Humboldt Seed Company",
+      "auto": false,
+      "feminisiert": true,
+      "regulaer": false,
+      "nur_klon": false,
+      "herkunft": "ausgeglichener Hybrid",
+      "bluetedauer_tage": 60,
+      "hat_details": true,
+      "quelle": "https://humboldtseedcompany.com/cob-salad/"
     },
     {
       "id": "humboldt-seed-company-collie-man-kush",
@@ -3916,7 +3942,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3929,8 +3955,21 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 55,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
+    },
+    {
+      "id": "humboldt-seed-company-donutz",
+      "name": "Donutz",
+      "breeder": "Humboldt Seed Company",
+      "auto": false,
+      "feminisiert": true,
+      "regulaer": false,
+      "nur_klon": false,
+      "herkunft": "ausgeglichener Hybrid",
+      "bluetedauer_tage": 60,
+      "hat_details": true,
+      "quelle": "https://humboldtseedcompany.com/donutz/"
     },
     {
       "id": "humboldt-seed-company-donutz-triploid",
@@ -3955,7 +3994,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3968,7 +4007,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 90,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -3981,7 +4020,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 102,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4011,6 +4050,19 @@
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
+      "id": "humboldt-seed-company-ed-rosenthal-s-super-high-life",
+      "name": "Ed Rosenthal's Super High Life",
+      "breeder": "Humboldt Seed Company",
+      "auto": false,
+      "feminisiert": true,
+      "regulaer": false,
+      "nur_klon": false,
+      "herkunft": "Sativa-dominant",
+      "bluetedauer_tage": 55,
+      "hat_details": true,
+      "quelle": "https://humboldtseedcompany.com/ed-rosenthals-super-high-life/"
+    },
+    {
       "id": "humboldt-seed-company-emerald-fire-og",
       "name": "Emerald Fire OG",
       "breeder": "Humboldt Seed Company",
@@ -4020,7 +4072,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4059,7 +4111,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4085,7 +4137,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4111,7 +4163,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 55,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4124,7 +4176,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4137,7 +4189,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 74,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4150,7 +4202,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 50,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4163,7 +4215,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 56,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4176,7 +4228,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 53,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4189,8 +4241,34 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
+    },
+    {
+      "id": "humboldt-seed-company-hawaiian-papayaz",
+      "name": "Hawaiian Papayaz",
+      "breeder": "Humboldt Seed Company",
+      "auto": false,
+      "feminisiert": true,
+      "regulaer": false,
+      "nur_klon": false,
+      "herkunft": "Sativa-dominant",
+      "bluetedauer_tage": 56,
+      "hat_details": true,
+      "quelle": "https://humboldtseedcompany.com/hawaiian-papayaz-feminized/"
+    },
+    {
+      "id": "humboldt-seed-company-hella-jelly",
+      "name": "Hella Jelly",
+      "breeder": "Humboldt Seed Company",
+      "auto": false,
+      "feminisiert": true,
+      "regulaer": false,
+      "nur_klon": false,
+      "herkunft": "Sativa-dominant",
+      "bluetedauer_tage": 45,
+      "hat_details": true,
+      "quelle": "https://humboldtseedcompany.com/hellajelly/"
     },
     {
       "id": "humboldt-seed-company-hella-jelly-autoflower",
@@ -4215,7 +4293,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 55,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4228,7 +4306,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4254,7 +4332,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4267,7 +4345,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4293,7 +4371,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 80,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4345,7 +4423,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 77,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4397,7 +4475,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 80,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4410,7 +4488,7 @@
       "nur_klon": false,
       "herkunft": "unbekannt",
       "bluetedauer_tage": 63,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4462,7 +4540,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 90,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4488,7 +4566,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 75,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4501,7 +4579,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4514,7 +4592,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4540,7 +4618,7 @@
       "nur_klon": false,
       "herkunft": "unbekannt",
       "bluetedauer_tage": 61,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4553,7 +4631,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4566,7 +4644,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 90,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4579,7 +4657,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 53,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4587,12 +4665,12 @@
       "name": "Old Growth OG",
       "breeder": "Humboldt Seed Company",
       "auto": false,
-      "feminisiert": false,
+      "feminisiert": true,
       "regulaer": true,
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4605,7 +4683,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 70,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4618,8 +4696,21 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 56,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
+    },
+    {
+      "id": "humboldt-seed-company-peach-emoji",
+      "name": "Peach Emoji",
+      "breeder": "Humboldt Seed Company",
+      "auto": false,
+      "feminisiert": true,
+      "regulaer": false,
+      "nur_klon": false,
+      "herkunft": "Hybrid",
+      "bluetedauer_tage": 60,
+      "hat_details": true,
+      "quelle": "https://humboldtseedcompany.com/peach-emoji-feminized/"
     },
     {
       "id": "humboldt-seed-company-pineapple-muffin",
@@ -4631,7 +4722,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 45,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4644,7 +4735,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 90,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4657,7 +4748,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 45,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4670,7 +4761,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4683,7 +4774,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4696,7 +4787,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 80,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4709,8 +4800,21 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
+    },
+    {
+      "id": "humboldt-seed-company-purple-berry-muffinz",
+      "name": "Purple Berry Muffinz",
+      "breeder": "Humboldt Seed Company",
+      "auto": false,
+      "feminisiert": true,
+      "regulaer": false,
+      "nur_klon": false,
+      "herkunft": "ausgeglichener Hybrid",
+      "bluetedauer_tage": 55,
+      "hat_details": true,
+      "quelle": "https://humboldtseedcompany.com/purple-berry-muffinz-cannabis-seeds/"
     },
     {
       "id": "humboldt-seed-company-purple-mountain-majesty",
@@ -4748,7 +4852,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 90,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4774,7 +4878,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4787,7 +4891,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 70,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4813,7 +4917,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4826,7 +4930,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 55,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4852,7 +4956,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 50,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4891,7 +4995,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": null,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4921,6 +5025,19 @@
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
+      "id": "humboldt-seed-company-the-bird",
+      "name": "The Bird",
+      "breeder": "Humboldt Seed Company",
+      "auto": false,
+      "feminisiert": true,
+      "regulaer": false,
+      "nur_klon": false,
+      "herkunft": "Indica-dominant",
+      "bluetedauer_tage": 65,
+      "hat_details": true,
+      "quelle": "https://humboldtseedcompany.com/the-bird-cannabis-seeds/"
+    },
+    {
       "id": "humboldt-seed-company-the-bling",
       "name": "The Bling",
       "breeder": "Humboldt Seed Company",
@@ -4943,7 +5060,7 @@
       "nur_klon": false,
       "herkunft": "Hybrid",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4956,7 +5073,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Sativa",
       "bluetedauer_tage": 60,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4969,7 +5086,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 80,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -4995,7 +5112,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 70,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -5008,7 +5125,7 @@
       "nur_klon": false,
       "herkunft": "überwiegend Indica",
       "bluetedauer_tage": 65,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {
@@ -5034,7 +5151,7 @@
       "nur_klon": false,
       "herkunft": "Ruderalis-Hybrid",
       "bluetedauer_tage": 84,
-      "hat_details": false,
+      "hat_details": true,
       "quelle": "https://seedfinder.eu/de/database/breeder/humboldt-seed-company"
     },
     {

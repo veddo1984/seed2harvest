@@ -79,6 +79,10 @@ class Sorte(Produkt):
     max_hoehe_indoor_cm = models.PositiveSmallIntegerField("max. Höhe indoor (cm)", null=True, blank=True)
     max_hoehe_outdoor_cm = models.PositiveSmallIntegerField("max. Höhe outdoor (cm)", null=True, blank=True)
     hoehe_hinweis = models.CharField("Höhe (Hinweis)", max_length=100, blank=True)
+    hoehe_kategorie = models.CharField(
+        "Höhenklasse", max_length=20, blank=True, choices=[
+            ("klein", "klein"), ("mittel", "mittel"), ("mittel-hoch", "mittel-hoch"), ("hoch", "hoch")],
+        help_text="Grobe Einordnung, wenn keine cm-Angabe vorliegt (Fallback für die Höhenwarnung).")
     ertrag_indoor_g_m2 = models.PositiveIntegerField("Ertrag indoor (g/m²)", null=True, blank=True)
     ertrag_outdoor_g_pflanze = models.PositiveIntegerField("Ertrag outdoor (g/Pflanze)", null=True, blank=True)
     thc_min_prozent = models.FloatField("THC min. %", null=True, blank=True)

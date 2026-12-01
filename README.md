@@ -33,7 +33,7 @@ Dann im Browser öffnen: <http://127.0.0.1:8000/admin/>
 
 | Bereich | Inhalt |
 |---|---|
-| Sorten / Samen | 390 Sorten aus dem Katalog, davon 51 mit Details (Genetik, Dauer, Höhe, Ertrag, THC, Geschmack, Terpene, Rosin) |
+| Sorten / Samen | 399 Sorten aus dem Katalog, davon 245 mit Details (Genetik, Dauer, Höhe in cm oder Höhenklasse, Ertrag, THC, Geschmack, Terpene, Rosin) |
 | Zelte | 21 Zelte (AC Infinity, VIVOSUN), Grundfläche wird bei Bedarf aus Breite × Tiefe berechnet |
 | Lampen | 34 LED-Lampen (AC Infinity, SANlight, VIVOSUN) |
 | Abluft | Rohrventilatoren usw. (Durchmesser, m³/h, Watt, dB, EC-Motor, regelbar). Noch leer, per Formular oder CSV füllen |
