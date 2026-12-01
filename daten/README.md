@@ -52,7 +52,7 @@ Stand: 01.12.2026 · Hersteller: AC Infinity, VIVOSUN, SANlight (Hardware) · He
 | Datei | Inhalt |
 |---|---|
 | `hardware_zelte.json` / `.csv` | 21 Zelte: AC Infinity CLOUDLAB (14), VIVOSUN Standard (7) |
-| `hardware_lampen.json` / `.csv` | 32 LED-Lampen: AC Infinity IONFRAME/IONBOARD/IONPRIME, SANlight EVO 1.5 und Q-Serie Gen2, VIVOSUN VS und AeroLight |
+| `hardware_lampen.json` / `.csv` | 34 LED-Lampen: AC Infinity IONFRAME/IONBOARD/IONPRIME, SANlight EVO 1.5 und Q-Serie Gen2, VIVOSUN VS, VSFL-Bars und AeroLight |
 | `duenger_produkte.json` / `.csv` | 27 Dünger und Zusätze: Hesi (14), BioBizz (13) |
 | `duenger_schemata.json` | 7 Hersteller-Düngeschemata mit Wochen und Gaben (verschachtelt, für die API) |
 | `duenger_schemata_wochen.csv` | Dieselben Schemata flach: eine Zeile pro Woche und Produkt |
@@ -94,7 +94,7 @@ Pro Schema: `wochen[]` mit `woche_nr` (fortlaufend ab 0), `phase` (Steckling/Wac
 ## Hinweise und Lücken
 - AC Infinity veröffentlicht kein PPF in µmol/s, nur PPFD-Spitzenwerte und die Dioden-Effizienz. Bei IONBOARD fehlen Effizienz und Dimmung
 - SANlight gibt Leistung und PPF pro Baureihe (EVO 3/4/5/6) an. Länge und Gewicht habe ich in Datenblatt-Reihenfolge den Modellen zugeordnet (passt bei EVO 4-120 zur Produktseite). Bei der Q-Serie ist auch die PPF-Zuordnung abgeleitet
-- VIVOSUN: nur 5 Lampen mit belastbaren Daten (VS1000, VS2000, AeroLight 320/350/850 W). Die übrigen Leistungsstufen stehen auf den Shopseiten ohne eigene Daten
+- VIVOSUN: 7 Lampen mit belastbaren Daten (VS1000, VS2000, VSFL4300, VSFL6450, AeroLight 320/350/850 W). Die übrigen Leistungsstufen (z. B. AeroLight 120/180/240/550 W) stehen auf den Shopseiten ohne eigene Daten. Bei den VSFL-Bars fehlen Gewicht, Lebensdauer und IP-Schutz, beim VSFL4300 auch die Maße
 - Hesi: Das offizielle PDF war nicht lesbar. Die Wochenwerte stammen von zwei Händlerseiten, die übereinstimmend das Hesi-Schema 2022 wiedergeben. NPK fehlt für Hesi Coco, Hydro Wuchs/Blüte, Wurzel-Complex, PowerZyme und SuperVit
 - BioBizz: Wochenwerte direkt aus den Hersteller-PDFs. Fish·Mix-NPK (4-0-3) stammt von einem US-Händler. Das EU-Etikett kann abweichen
 

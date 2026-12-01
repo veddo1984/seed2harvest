@@ -3,7 +3,7 @@
     "beschreibung": "Lampen-Stammdaten für Seed2Harvest (AC Infinity, SANlight, VIVOSUN)",
     "stand": "2026-12-01",
     "hinweis": "Angaben laut Hersteller-/Händlerseiten, nicht unabhängig geprüft. null = nicht veröffentlicht oder nicht gefunden. ppf_berechnet_umol_s = Leistung × Leuchten-Effizienz.",
-    "anzahl": 32
+    "anzahl": 34
   },
   "lampen": [
     {
@@ -1248,6 +1248,90 @@
       "bild_lizenz": null,
       "quellen": [
         "https://trimleaf.com/products/vivosun-aerolight-850w-led-grow-light-5x5ft"
+      ]
+    },
+    {
+      "id": "vivosun-vsfl4300",
+      "name": "VSFL4300",
+      "hersteller": "VIVOSUN",
+      "serie": "VSF/VSFL Bar",
+      "bauform": "Bar (klappbar, 4 Bars)",
+      "leistung_w": 430,
+      "ppf_umol_s": null,
+      "ppf_berechnet_umol_s": 1204,
+      "effizienz_umol_j": 2.8,
+      "effizienz_bezug": "Leuchte",
+      "ppfd_max_umol_m2_s": null,
+      "ppfd_hinweis": null,
+      "abdeckung_bluete_cm": [
+        122,
+        122
+      ],
+      "abdeckung_bluete_m2": 1.49,
+      "abdeckung_wachstum_cm": [
+        152,
+        152
+      ],
+      "abdeckung_wachstum_m2": 2.31,
+      "abdeckung_hinweis": "Herstellerangabe in ft",
+      "dimmbar": true,
+      "dimm_bereich": "40–100 %",
+      "dimm_hinweis": "Dimmknopf oder GrowHub-Controller, 6 Stufen: 40/50/60/80/100 % und EXT (extern); bis 160 Leuchten koppelbar",
+      "laenge_cm": null,
+      "breite_cm": null,
+      "hoehe_cm": null,
+      "gewicht_kg": null,
+      "dioden": "Vollspektrum 380–780 nm inkl. UVA und Dunkelrot",
+      "lebensdauer_h": null,
+      "ip_schutz": null,
+      "hinweis": "Netzteil abnehmbar; Maße, Gewicht, Lebensdauer und IP-Schutz nicht veröffentlicht",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://legacy.vivosun.com/vivosun-vsfl4300-led-grow-light-p157810206283517606-v157810206283517605",
+        "https://www.trimleaf.com/products/vivosun-vsfl4300-full-spectrum-led-grow-light"
+      ]
+    },
+    {
+      "id": "vivosun-vsfl6450",
+      "name": "VSFL6450",
+      "hersteller": "VIVOSUN",
+      "serie": "VSF/VSFL Bar",
+      "bauform": "Bar (klappbar)",
+      "leistung_w": 645,
+      "ppf_umol_s": null,
+      "ppf_berechnet_umol_s": 1806,
+      "effizienz_umol_j": 2.8,
+      "effizienz_bezug": "Leuchte",
+      "ppfd_max_umol_m2_s": null,
+      "ppfd_hinweis": null,
+      "abdeckung_bluete_cm": [
+        122,
+        122
+      ],
+      "abdeckung_bluete_m2": 1.49,
+      "abdeckung_wachstum_cm": [
+        152,
+        152
+      ],
+      "abdeckung_wachstum_m2": 2.31,
+      "abdeckung_hinweis": "Herstellerangabe in ft (EU-Shop nennt pauschal 5×5 ft)",
+      "dimmbar": true,
+      "dimm_bereich": "40–100 %",
+      "dimm_hinweis": "Dimmknopf oder GrowHub-Controller, 6 Stufen: 40/50/60/80/100 % und EXT (extern); bis 160 Leuchten koppelbar",
+      "laenge_cm": 110.7,
+      "breite_cm": 105.3,
+      "hoehe_cm": 7.6,
+      "gewicht_kg": null,
+      "dioden": "Vollspektrum 380–780 nm",
+      "lebensdauer_h": null,
+      "ip_schutz": null,
+      "hinweis": "Netzteil abnehmbar; Gewicht, Lebensdauer und IP-Schutz nicht veröffentlicht",
+      "bild_url": null,
+      "bild_lizenz": null,
+      "quellen": [
+        "https://vivosun.com/vivosun-vsfl-led-grow-light-p148646090390678529",
+        "https://vivosun.com/en-DE/vivosun-vsfl6450-led-grow-light-p157810206283517606-v157810206283517666"
       ]
     }
   ]
