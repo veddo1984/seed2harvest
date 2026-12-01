@@ -71,12 +71,31 @@ class HerstellerAdmin(MusterCsvMixin, ImportExportModelAdmin):
         return obj._duenger
 
 
+class HoeheFilter(admin.SimpleListFilter):
+    title = "Höhe"
+    parameter_name = "hoehe"
+
+    def lookups(self, request, model_admin):
+        return [("cm", "in cm angegeben"), ("text", "nur als Text (z. B. „mittel“)"), ("keine", "keine Angabe")]
+
+    def queryset(self, request, queryset):
+        from django.db.models import Q
+        cm = Q(max_hoehe_indoor_cm__isnull=False) | Q(max_hoehe_outdoor_cm__isnull=False)
+        if self.value() == "cm":
+            return queryset.filter(cm)
+        if self.value() == "text":
+            return queryset.exclude(cm).exclude(hoehe_hinweis="")
+        if self.value() == "keine":
+            return queryset.exclude(cm).filter(hoehe_hinweis="")
+        return queryset
+
+
 @admin.register(Sorte)
 class SorteAdmin(StammdatenAdmin):
     resource_classes = [r.SorteResource, r.SorteKatalogResource]
-    list_display = ("name", "hersteller", "auto", "feminisiert", "herkunft", "dauer_anzeige",
+    list_display = ("name", "hersteller", "auto", "feminisiert", "herkunft", "dauer_anzeige", "hoehe_anzeige",
                     "thc_max_prozent", "rosin_tauglichkeit", "hat_details", "aktiv")
-    list_filter = ("hersteller", "auto", "feminisiert", "regulaer", "herkunft", "hat_details", "aktiv")
+    list_filter = ("hersteller", "auto", "feminisiert", "regulaer", "herkunft", HoeheFilter, "hat_details", "aktiv")
     search_fields = ("name", "slug", "genetik", "hersteller__name")
     list_editable = ("aktiv",)
     fieldsets = (
@@ -92,6 +111,13 @@ class SorteAdmin(StammdatenAdmin):
         ("Hinweis", {"fields": ("hinweis",)}),
         META_FIELDSET,
     )
+
+    @admin.display(description="Höhe indoor / outdoor")
+    def hoehe_anzeige(self, obj):
+        werte = [f"{v} cm" if v else "–" for v in (obj.max_hoehe_indoor_cm, obj.max_hoehe_outdoor_cm)]
+        if obj.max_hoehe_indoor_cm or obj.max_hoehe_outdoor_cm:
+            return " / ".join(werte)
+        return obj.hoehe_hinweis or "–"
 
     @admin.display(description="Dauer (Tage)")
     def dauer_anzeige(self, obj):
