@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% block title %}Tagebuch-Eintrag – Seed2Harvest{% endblock %}
+{% block inhalt %}
+<div class="container py-4" style="max-width:900px">
+  <a class="small" href="{% url 'grows:detail' grow.pk %}"><i class="bi bi-arrow-left"></i> {{ grow.name }}</a>
+  <h1 class="h3 mt-2">{% if eintrag.pk %}Eintrag bearbeiten{% else %}Neuer Eintrag{% endif %}{% if grow.tag %} <span class="text-muted fs-5">· Tag {{ grow.tag }}</span>{% endif %}</h1>
+  <p class="text-muted small">Alles ist optional. Ein Foto oder eine Notiz reicht auch.</p>
+  <form method="post" enctype="multipart/form-data" novalidate>{% csrf_token %}
+    {% for e in form.non_field_errors %}<div class="alert alert-danger">{{ e }}</div>{% endfor %}
+    <div class="row g-2">
+      <div class="col-md-5">{% include "grows/_feld.html" with f=form.pflanze %}</div>
+      <div class="col-md-4">{% include "grows/_feld.html" with f=form.zeitpunkt %}</div>
+      <div class="col-md-3">{% include "grows/_feld.html" with f=form.phase %}</div>
+    </div>
+    <ul class="nav nav-tabs mt-2" role="tablist">
+      <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#t-pflanze" type="button">Pflanze</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#t-klima" type="button">Klima &amp; Licht</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#t-wasser" type="button">Wasser &amp; Dünger</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#t-fotos" type="button">Fotos</button></li>
+    </ul>
+    <div class="tab-content card card-body border-top-0 rounded-0 rounded-bottom shadow-sm mb-3">
+      <div class="tab-pane fade show active" id="t-pflanze">
+        <div class="row g-2">
+          <div class="col-md-3">{% include "grows/_feld.html" with f=form.hoehe_cm %}</div>
+          <div class="col-md-9">
+            <label class="form-label">Maßnahmen</label>
+            <div class="d-flex flex-wrap gap-3">{% for c in form.massnahmen %}<div class="form-check">{{ c.tag }}<label class="form-check-label" for="{{ c.id_for_label }}">{{ c.choice_label }}</label></div>{% endfor %}</div>
+          </div>
+        </div>
+        {% include "grows/_feld.html" with f=form.notiz %}
+      </div>
+      <div class="tab-pane fade" id="t-klima">
+        <div class="row g-2">
+          <div class="col-md-4">{% include "grows/_feld.html" with f=form.temperatur_c %}</div>
+          <div class="col-md-4">{% include "grows/_feld.html" with f=form.luftfeuchte_prozent %}</div>
+          <div class="col-md-4"><label class="form-label">VPD (berechnet)</label><div class="form-control-plaintext" id="vpd">–</div></div>
+          <div class="col-md-4">{% include "grows/_feld.html" with f=form.licht_h %}</div>
+          <div class="col-md-4">{% include "grows/_feld.html" with f=form.lampe_dimmung_prozent %}</div>
+          <div class="col-md-4">{% include "grows/_feld.html" with f=form.lampe_abstand_cm %}</div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="t-wasser">
+        <div class="row g-2">
+          <div class="col-md-4">{% include "grows/_feld.html" with f=form.wasser_l %}</div>
+          <div class="col-md-4">{% include "grows/_feld.html" with f=form.ph %}</div>
+          <div class="col-md-4">{% include "grows/_feld.html" with f=form.ec_ms_cm %}</div>
+        </div>
+        {% if woche %}
+          <div class="alert alert-success small py-2">Vorschlag aus <strong>{{ grow.duengeschema }}</strong>, {{ woche.label|default:woche.get_phase_display }}{% if woche.ec_ms_cm %} (EC {{ woche.ec_ms_cm }}){% endif %}:
+            {% for g in woche.gaben.all %}{{ g.duenger.name }} {{ g.menge|floatformat:"-2"|default:"–" }} {{ g.einheit }}{% if g.alternative_zu %} (statt {{ g.alternative_zu.name }}){% endif %}{% if not forloop.last %}, {% endif %}{% empty %}nur Wasser{% endfor %}
+            {% if vorschlag and not request.GET.schema %}<a class="ms-2" href="?schema=1{% if request.GET.pflanze %}&pflanze={{ request.GET.pflanze }}{% endif %}">übernehmen</a>{% endif %}
+          </div>
+        {% endif %}
+        {{ gaben.management_form }}
+        {% for g in gaben %}
+          <div class="row g-2 align-items-end mb-2">
+            {{ g.id }}
+            <div class="col-md-4">{% include "grows/_feld.html" with f=g.duenger klasse="mb-0" %}</div>
+            <div class="col-md-3">{% include "grows/_feld.html" with f=g.duenger_freitext klasse="mb-0" %}</div>
+            <div class="col-md-2">{% include "grows/_feld.html" with f=g.menge klasse="mb-0" %}</div>
+            <div class="col-md-2">{% include "grows/_feld.html" with f=g.einheit klasse="mb-0" %}</div>
+            <div class="col-md-1">{% if g.instance.pk %}<div class="form-check"><input class="form-check-input" type="checkbox" name="{{ g.DELETE.html_name }}" id="{{ g.DELETE.id_for_label }}"><label class="form-check-label small" for="{{ g.DELETE.id_for_label }}">weg</label></div>{% endif %}</div>
+            {% for e in g.non_field_errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}
+          </div>
+        {% endfor %}
+      </div>
+      <div class="tab-pane fade" id="t-fotos">
+        {% if eintrag.pk %}
+          <div class="d-flex flex-wrap gap-3 mb-3">
+          {% for f in eintrag.fotos.all %}
+            <div class="text-center"><img class="eintrag-foto d-block mb-1" src="{{ f.bild.url }}" alt="">
+              <div class="form-check small"><input class="form-check-input" type="checkbox" name="foto_loeschen" value="{{ f.pk }}" id="fl{{ f.pk }}"><label class="form-check-label" for="fl{{ f.pk }}">löschen</label></div></div>
+          {% endfor %}
+          </div>
+        {% endif %}
+        <label class="form-label" for="id_fotos">Fotos hinzufügen</label>
+        {{ fotos.fotos }}
+        <div class="form-text">Mehrere Fotos auf einmal möglich, je höchstens 10 MB. Große Fotos werden automatisch verkleinert.</div>
+        {% for e in fotos.fotos.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}
+      </div>
+    </div>
+    <div class="d-flex justify-content-between">
+      <a class="btn btn-link" href="{% url 'grows:detail' grow.pk %}">Abbrechen</a>
+      <button class="btn btn-primary btn-lg" type="submit">Speichern</button>
+    </div>
+  </form>
+  {% if eintrag.pk %}
+  <form method="post" action="{% url 'grows:eintrag_loeschen' grow.pk eintrag.pk %}" class="text-end mt-3" onsubmit="return confirm('Eintrag wirklich löschen?')">{% csrf_token %}
+    <button class="btn btn-sm btn-link text-danger" type="submit">Eintrag löschen</button>
+  </form>
+  {% endif %}
+</div>
+{% endblock %}
+{% block skripte %}
+<script>
+  const t = document.getElementById('id_temperatur_c'), rf = document.getElementById('id_luftfeuchte_prozent');
+  function vpd() {
+    const T = parseFloat(t.value.replace(',', '.')), RH = parseFloat(rf.value.replace(',', '.'));
+    document.getElementById('vpd').textContent = isNaN(T) || isNaN(RH) ? '–'
+      : (0.6108 * Math.exp(17.27 * T / (T + 237.3)) * (1 - RH / 100)).toFixed(2).replace('.', ',') + ' kPa';
+  }
+  t.addEventListener('input', vpd); rf.addEventListener('input', vpd); vpd();
+  // Tab mit Fehlern öffnen
+  const fehler = document.querySelector('.tab-pane .text-danger');
+  if (fehler) bootstrap.Tab.getOrCreateInstance(document.querySelector(`[data-bs-target="#${fehler.closest('.tab-pane').id}"]`)).show();
+</script>
+{% endblock %}

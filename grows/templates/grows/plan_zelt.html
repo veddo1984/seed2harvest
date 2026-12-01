@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}Grow planen: Zelt – Seed2Harvest{% endblock %}
+{% block inhalt %}
+<div class="container py-4" style="max-width:820px">
+  <h1 class="h3">{% if grow.pk %}{{ grow.name }}{% else %}Neuen Grow planen{% endif %}</h1>
+  {% include "grows/_schritte.html" %}
+  <form method="post" novalidate>{% csrf_token %}
+    <div class="card shadow-sm mb-3"><div class="card-body">
+      <h2 class="h5">1. Dein Zelt</h2>
+      {% include "grows/_feld.html" with f=form.name %}
+      <div class="mb-3">
+        {% for r in form.quelle %}
+        <div class="form-check form-check-inline">{{ r.tag }}<label class="form-check-label" for="{{ r.id_for_label }}">{{ r.choice_label }}</label></div>
+        {% endfor %}
+      </div>
+      <div id="block-stammdaten">
+        {% include "grows/_feld.html" with f=form.zelt %}
+      </div>
+      <div id="block-eigen">
+        <div class="row g-2">
+          <div class="col-sm-4">{% include "grows/_feld.html" with f=form.zelt_hoehe_cm %}</div>
+          <div class="col-sm-4">{% include "grows/_feld.html" with f=form.zelt_breite_cm %}</div>
+          <div class="col-sm-4">{% include "grows/_feld.html" with f=form.zelt_tiefe_cm %}</div>
+        </div>
+        {% include "grows/_feld.html" with f=form.zelt_hersteller %}
+        <div class="form-text mb-3">Pflicht ist nur die Höhe. Mit Breite und Tiefe prüfen wir zusätzlich, ob alle Töpfe hineinpassen.</div>
+      </div>
+    </div></div>
+    <div class="card shadow-sm mb-3"><div class="card-body">
+      <h2 class="h5">Ausstattung <span class="text-muted fs-6">(optional)</span></h2>
+      <p class="small text-muted">Mit der Lampe rechnen wir die nutzbare Höhe genauer. Mit einem Düngeschema schlägt das Tagebuch die Mengen der Woche vor.</p>
+      <div class="row g-2">
+        <div class="col-md-6">{% include "grows/_feld.html" with f=form.lampe %}</div>
+        <div class="col-md-6">{% include "grows/_feld.html" with f=form.abluft %}</div>
+        <div class="col-md-6">{% include "grows/_feld.html" with f=form.duengeschema %}</div>
+        <div class="col-md-3">{% include "grows/_feld.html" with f=form.substrat %}</div>
+        <div class="col-md-3">{% include "grows/_feld.html" with f=form.geplanter_start %}</div>
+      </div>
+    </div></div>
+    <div class="d-flex justify-content-end"><button class="btn btn-primary btn-lg" type="submit">Weiter zu den Töpfen <i class="bi bi-arrow-right"></i></button></div>
+  </form>
+</div>
+{% endblock %}
+{% block skripte %}
+<script>
+  function umschalten() {
+    const eigen = document.querySelector('input[name=quelle]:checked')?.value === 'eigen';
+    document.getElementById('block-eigen').hidden = !eigen;
+    document.getElementById('block-stammdaten').hidden = eigen;
+  }
+  document.querySelectorAll('input[name=quelle]').forEach(r => r.addEventListener('change', umschalten));
+  umschalten();
+</script>
+{% endblock %}

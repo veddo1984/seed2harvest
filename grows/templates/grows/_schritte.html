@@ -1,0 +1,9 @@
+<div class="schritte my-4">
+  {% for key, titel in schritte %}
+  <div class="schritt {% if forloop.counter < schritt_nr %}fertig{% elif forloop.counter == schritt_nr %}aktiv{% endif %}">
+    {% if grow.pk and forloop.counter <= schritt_nr|add:1 %}<a href="{% url 'grows:'|add:key grow.pk %}">{% endif %}
+      <span class="punkt">{% if forloop.counter < schritt_nr %}<i class="bi bi-check-lg"></i>{% else %}{{ forloop.counter }}{% endif %}</span><br>{{ titel }}
+    {% if grow.pk and forloop.counter <= schritt_nr|add:1 %}</a>{% endif %}
+  </div>
+  {% endfor %}
+</div>

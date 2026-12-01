@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block title %}Grow planen: Sorten – Seed2Harvest{% endblock %}
+{% block inhalt %}
+<div class="container py-4" style="max-width:980px">
+  <h1 class="h3">{{ grow.name }}</h1>
+  {% include "grows/_schritte.html" %}
+  <form method="post" novalidate>{% csrf_token %}{{ formset.management_form }}
+    <h2 class="h5">3. Sorten zuordnen</h2>
+    <p class="text-muted small">Wähle für jeden Topf erst die Samenbank, dann die Sorte. Ist deine Sorte nicht dabei, trag sie selbst ein. Bei photoperiodischen Sorten bestimmst du die Wachstumsphase selbst, davon hängen Gesamtdauer und Höhe ab.</p>
+    {% for f in formset %}
+    <div class="card shadow-sm mb-3 pflanze-form"><div class="card-body">
+      {{ f.id }}
+      <div class="d-flex justify-content-between">
+        <h3 class="h6">Topf {{ f.instance.nummer }} · {{ f.instance.topf_liter|floatformat:"-1" }} L</h3>
+        <div class="form-check small"><input class="form-check-input" type="checkbox" name="{{ f.DELETE.html_name }}" id="{{ f.DELETE.id_for_label }}"><label class="form-check-label text-danger" for="{{ f.DELETE.id_for_label }}">Topf entfernen</label></div>
+      </div>
+      {% for e in f.non_field_errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}
+      <div class="row g-2">
+        <div class="col-md-4">
+          <label class="form-label">Samenbank</label>
+          <select class="form-select samenbank">
+            <option value="">– bitte wählen –</option>
+            {% for b in breeder %}<option value="{{ b.pk }}" {% if f.instance.sorte and f.instance.sorte.hersteller_id == b.pk %}selected{% endif %}>{{ b.name }}</option>{% endfor %}
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label class="form-label" for="{{ f.sorte.id_for_label }}">Sorte</label>
+          <select class="form-select sorte" name="{{ f.sorte.html_name }}" id="{{ f.sorte.id_for_label }}" data-wert="{{ f.sorte.value|default:'' }}"></select>
+          {% for e in f.sorte.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}
+        </div>
+        <div class="col-md-4 wachstum">{% include "grows/_feld.html" with f=f.wachstum_wochen_geplant %}</div>
+      </div>
+      <details class="mt-1" {% if f.instance.sorte_freitext or f.errors %}open{% endif %}>
+        <summary class="small text-muted">Eigene Sorte, Bezeichnung, Topf ändern</summary>
+        <div class="row g-2 mt-1">
+          <div class="col-md-4">{% include "grows/_feld.html" with f=f.sorte_freitext %}</div>
+          <div class="col-md-2">{% include "grows/_feld.html" with f=f.autoflower %}</div>
+          <div class="col-md-2">{% include "grows/_feld.html" with f=f.topf_liter %}</div>
+          <div class="col-md-2">{% include "grows/_feld.html" with f=f.topf_hoehe_cm %}</div>
+          <div class="col-md-2">{% include "grows/_feld.html" with f=f.bezeichnung %}</div>
+        </div>
+      </details>
+    </div></div>
+    {% endfor %}
+    <div class="d-flex justify-content-between">
+      <a class="btn btn-link" href="{% url 'grows:toepfe' grow.pk %}"><i class="bi bi-arrow-left"></i> Töpfe</a>
+      <button class="btn btn-primary btn-lg" type="submit">Plan analysieren <i class="bi bi-arrow-right"></i></button>
+    </div>
+  </form>
+</div>
+{{ sorten_daten|json_script:"sorten-daten" }}
+{% endblock %}
+{% block skripte %}
+<script>
+  const SORTEN = JSON.parse(document.getElementById("sorten-daten").textContent);
+  document.querySelectorAll('.pflanze-form').forEach(karte => {
+    const bank = karte.querySelector('.samenbank'), sorte = karte.querySelector('.sorte');
+    const wachstum = karte.querySelector('.wachstum');
+    function fuellen(wert) {
+      sorte.innerHTML = '<option value="">– Sorte wählen –</option>';
+      (SORTEN[bank.value] || []).forEach(([id, name, auto]) => {
+        const o = new Option(name + (auto ? ' (Auto)' : ''), id, false, String(id) === String(wert));
+        o.dataset.auto = auto ? '1' : '';
+        sorte.add(o);
+      });
+      sorte.disabled = !bank.value;
+      wachstumZeigen();
+    }
+    function wachstumZeigen() {
+      const o = sorte.selectedOptions[0];
+      wachstum.hidden = !!(o && o.dataset.auto);
+    }
+    bank.addEventListener('change', () => fuellen(''));
+    sorte.addEventListener('change', wachstumZeigen);
+    fuellen(sorte.dataset.wert);
+  });
+</script>
+{% endblock %}

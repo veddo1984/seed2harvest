@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Ernte – Seed2Harvest{% endblock %}
+{% block inhalt %}
+<div class="container py-4" style="max-width:720px">
+  <a class="small" href="{% url 'grows:detail' grow.pk %}"><i class="bi bi-arrow-left"></i> {{ grow.name }}</a>
+  <h1 class="h3 mt-2">Ernte: Topf {{ pflanze.nummer }} · {{ pflanze.sorte_name }}</h1>
+  <p class="text-muted small">Trag das Nassgewicht direkt nach der Ernte ein und das Trockengewicht, sobald die Blüten trocken sind.</p>
+  {% if ernte %}
+  <div class="row g-2 text-center mb-3">
+    <div class="col"><div class="card card-body"><div class="small text-muted">Trocknungsverlust</div><div class="fs-5 wert">{% if ernte.trocknungsverlust_prozent is not None %}{{ ernte.trocknungsverlust_prozent|floatformat:1 }} %{% else %}–{% endif %}</div></div></div>
+    <div class="col"><div class="card card-body"><div class="small text-muted">Gramm pro Liter Topf</div><div class="fs-5 wert">{{ ernte.gramm_pro_liter|default_if_none:"–" }}</div></div></div>
+    <div class="col"><div class="card card-body"><div class="small text-muted">Gramm pro Watt</div><div class="fs-5 wert">{{ ernte.gramm_pro_watt|default_if_none:"–" }}</div></div></div>
+    <div class="col"><div class="card card-body"><div class="small text-muted">Trocknung</div><div class="fs-5 wert">{% if ernte.trocknungsdauer_tage is not None %}{{ ernte.trocknungsdauer_tage }} Tage{% else %}–{% endif %}</div></div></div>
+  </div>
+  {% endif %}
+  <form method="post" novalidate class="card card-body shadow-sm">{% csrf_token %}
+    <div class="row g-2">
+      <div class="col-md-6">{% include "grows/_feld.html" with f=form.geerntet_am %}</div>
+      <div class="col-md-6">{% include "grows/_feld.html" with f=form.nassgewicht_g %}</div>
+      <div class="col-md-6">{% include "grows/_feld.html" with f=form.trocken_am %}</div>
+      <div class="col-md-6">{% include "grows/_feld.html" with f=form.trockengewicht_g %}</div>
+    </div>
+    {% include "grows/_feld.html" with f=form.notiz %}
+    <div class="d-flex justify-content-between">
+      {% if ernte %}<a class="btn btn-outline-secondary" href="{% url 'grows:rosin' pflanze.pk %}">Rosin gepresst? Bewerten</a>{% else %}<span></span>{% endif %}
+      <button class="btn btn-primary" type="submit">Speichern</button>
+    </div>
+  </form>
+</div>
+{% endblock %}

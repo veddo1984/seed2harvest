@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Registrieren – Seed2Harvest{% endblock %}
+{% block inhalt %}{% include "registration/_karte.html" %}
+  <h1 class="h4 mb-3">Kostenlos registrieren</h1>
+  <form method="post" novalidate>{% csrf_token %}
+    {% for f in form %}{% include "registration/_feld.html" %}{% endfor %}
+    <button class="btn btn-primary w-100" type="submit">Konto anlegen</button>
+  </form>
+  <p class="small mt-3 mb-0">Schon registriert? <a href="{% url 'login' %}">Anmelden</a></p>
+</div></div></div>{% endblock %}

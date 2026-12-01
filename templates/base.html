@@ -1,0 +1,59 @@
+{% load static %}<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Seed2Harvest{% endblock %}</title>
+  <link rel="icon" href="{% static 'branding/favicon.ico' %}">
+  <link rel="apple-touch-icon" href="{% static 'branding/apple-touch-icon.png' %}">
+  <link rel="stylesheet" href="{% static 'vendor/bootstrap/bootstrap.min.css' %}">
+  <link rel="stylesheet" href="{% static 'vendor/bootstrap-icons/bootstrap-icons.min.css' %}">
+  <link rel="stylesheet" href="{% static 'branding/farben.css' %}">
+  <link rel="stylesheet" href="{% static 'branding/site.css' %}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+<nav class="navbar navbar-expand-md navbar-dark navbar-s2h">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="{% url 'start' %}">
+      <img src="{% static 'branding/logo-128.png' %}" alt="">Seed2Harvest
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menü">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-md-center gap-md-2">
+        {% if user.is_authenticated %}
+          <li class="nav-item"><a class="nav-link" href="{% url 'grows:liste' %}"><i class="bi bi-flower1"></i> Meine Grows</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'grows:neu' %}"><i class="bi bi-plus-circle"></i> Neuer Grow</a></li>
+          {% if user.is_staff %}<li class="nav-item"><a class="nav-link" href="{% url 'admin:index' %}"><i class="bi bi-gear"></i> Verwaltung</a></li>{% endif %}
+          <li class="nav-item">
+            <form method="post" action="{% url 'logout' %}" class="d-inline">{% csrf_token %}
+              <button class="btn btn-link nav-link" type="submit"><i class="bi bi-box-arrow-right"></i> Abmelden ({{ user }})</button>
+            </form>
+          </li>
+        {% else %}
+          <li class="nav-item"><a class="nav-link" href="{% url 'login' %}">Anmelden</a></li>
+          <li class="nav-item"><a class="btn btn-warning btn-sm" href="{% url 'registrieren' %}">Kostenlos registrieren</a></li>
+        {% endif %}
+      </ul>
+    </div>
+  </div>
+</nav>
+<main>
+  {% if messages %}
+  <div class="container mt-3">
+    {% for m in messages %}
+    <div class="alert alert-{% if m.tags == 'error' %}danger{% else %}{{ m.tags|default:'info' }}{% endif %} alert-dismissible fade show" role="alert">
+      {{ m }}<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Schließen"></button>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+  {% block inhalt %}{% endblock %}
+</main>
+<footer class="container py-4 text-center">Seed2Harvest · vom Samen bis zur Ernte</footer>
+<script src="{% static 'vendor/bootstrap/bootstrap.bundle.min.js' %}"></script>
+{% block skripte %}{% endblock %}
+</body>
+</html>

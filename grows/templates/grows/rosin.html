@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Rosin – Seed2Harvest{% endblock %}
+{% block inhalt %}
+<div class="container py-4" style="max-width:820px">
+  <a class="small" href="{% url 'grows:detail' grow.pk %}"><i class="bi bi-arrow-left"></i> {{ grow.name }}</a>
+  <h1 class="h3 mt-2">Rosin: Topf {{ pflanze.nummer }} · {{ pflanze.sorte_name }}</h1>
+  {% if pflanze.sorte.rosin_tauglichkeit %}<p class="small text-muted">Einschätzung aus den Stammdaten: {{ pflanze.sorte.rosin_tauglichkeit }}/10. Deine Bewertung zeigt, wie es bei dir wirklich lief.</p>{% endif %}
+  {% if pressungen %}
+  <div class="table-responsive mb-4"><table class="table table-sm align-middle">
+    <thead><tr><th>Datum</th><th>Material</th><th class="text-end">Einsatz</th><th class="text-end">Ausbeute</th><th class="text-end">%</th><th class="text-end">Bewertung</th><th></th></tr></thead>
+    <tbody>{% for r in pressungen %}
+      <tr><td>{{ r.datum|date:"d.m.Y" }}</td><td>{{ r.get_material_display }}</td><td class="text-end wert">{{ r.einsatz_g|floatformat:"-1" }} g</td><td class="text-end wert">{{ r.ausbeute_g|floatformat:"-2" }} g</td><td class="text-end wert">{{ r.ausbeute_prozent|floatformat:1 }} %</td><td class="text-end"><strong>{{ r.bewertung }}</strong>/10</td><td class="text-end"><a href="{% url 'grows:rosin_bearbeiten' pflanze.pk r.pk %}"><i class="bi bi-pencil"></i></a></td></tr>
+    {% endfor %}</tbody>
+  </table></div>
+  {% endif %}
+  <form method="post" novalidate class="card card-body shadow-sm">{% csrf_token %}
+    <h2 class="h5">{% if pressung.pk %}Pressung bearbeiten{% else %}Neue Pressung{% endif %}</h2>
+    <div class="row g-2">
+      <div class="col-md-4">{% include "grows/_feld.html" with f=form.datum %}</div>
+      <div class="col-md-4">{% include "grows/_feld.html" with f=form.material %}</div>
+      <div class="col-md-2">{% include "grows/_feld.html" with f=form.einsatz_g %}</div>
+      <div class="col-md-2">{% include "grows/_feld.html" with f=form.ausbeute_g %}</div>
+      <div class="col-md-3">{% include "grows/_feld.html" with f=form.temperatur_c %}</div>
+      <div class="col-md-3">{% include "grows/_feld.html" with f=form.dauer_s %}</div>
+      <div class="col-md-6">
+        <label class="form-label" for="id_bewertung">Rosin-Tauglichkeit: <strong id="bewertung-wert">{{ form.bewertung.value|default:5 }}</strong>/10</label>
+        {{ form.bewertung }}
+        {% for e in form.bewertung.errors %}<div class="text-danger small">{{ e }}</div>{% endfor %}
+      </div>
+    </div>
+    {% include "grows/_feld.html" with f=form.notiz %}
+    <div class="d-flex justify-content-between">
+      {% if pressung.pk %}<button class="btn btn-link text-danger" name="loeschen" value="1" type="submit" formnovalidate>Löschen</button>{% else %}<span></span>{% endif %}
+      <button class="btn btn-primary" type="submit">Speichern</button>
+    </div>
+  </form>
+</div>
+{% endblock %}
+{% block skripte %}
+<script>
+  const b = document.getElementById('id_bewertung');
+  b.addEventListener('input', () => document.getElementById('bewertung-wert').textContent = b.value);
+</script>
+{% endblock %}

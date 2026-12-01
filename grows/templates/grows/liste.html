@@ -1,0 +1,38 @@
+{% extends "base.html" %}{% load static %}
+{% block title %}Meine Grows – Seed2Harvest{% endblock %}
+{% block inhalt %}
+<div class="container py-4">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h1 class="h3 mb-0">Meine Grows</h1>
+    <a class="btn btn-primary" href="{% url 'grows:neu' %}"><i class="bi bi-plus-lg"></i> Neuen Grow planen</a>
+  </div>
+  {% if grows %}
+  <div class="row g-3">
+    {% for g in grows %}
+    <div class="col-md-6 col-lg-4">
+      <a class="card h-100 text-decoration-none text-reset shadow-sm" href="{% url 'grows:detail' g.pk %}">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-start mb-2">
+            <h2 class="h5 mb-0">{{ g.name }}</h2>
+            <span class="badge {% if g.status == 'planung' %}text-bg-secondary{% elif g.status == 'aktiv' %}phase-badge{% elif g.status == 'trocknung' %}phase-bluete{% else %}text-bg-dark{% endif %}">{{ g.get_status_display }}</span>
+          </div>
+          <div class="text-muted small mb-2">{{ g.zelt_bezeichnung }}</div>
+          {% with ps=g.pflanzen.all %}
+          <div class="small">{{ ps|length }} Pflanze{{ ps|length|pluralize:"n" }}{% if ps %}: {% for p in ps %}{{ p.sorte_name }}{% if not forloop.last %}, {% endif %}{% endfor %}{% endif %}</div>
+          {% endwith %}
+          {% if g.tag %}<div class="mt-2 fw-semibold text-gruen">Tag {{ g.tag }}</div>{% endif %}
+        </div>
+      </a>
+    </div>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="text-center py-5">
+    <img src="{% static 'branding/logo-400.png' %}" alt="" width="160" class="mb-3">
+    <h2 class="h4">Noch kein Grow</h2>
+    <p class="text-muted">Plane deinen ersten Grow in vier kurzen Schritten: Zelt, Töpfe, Sorten, Analyse.</p>
+    <a class="btn btn-primary btn-lg" href="{% url 'grows:neu' %}">Ersten Grow planen</a>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}
