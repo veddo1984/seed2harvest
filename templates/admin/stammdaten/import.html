@@ -1,0 +1,15 @@
+{% extends "admin/import_export/import.html" %}
+{% block import_form_additional_info %}
+  {{ block.super }}
+  {% if muster_links %}
+  <div class="s2h-muster">
+    <strong>Muster-CSV herunterladen:</strong>
+    <ul>
+      {% for name, url in muster_links %}<li><a href="{{ url }}">⬇ {{ name }}</a></li>{% endfor %}
+    </ul>
+    <p class="help">Kopfzeile nicht ändern. Trennzeichen „;“, Listen mit „|“, Dezimalzahlen mit Komma oder Punkt.
+      Gleiche <code>id</code> = Eintrag wird aktualisiert, neue <code>id</code> = Eintrag wird angelegt.
+      Vor dem Speichern siehst du eine Vorschau.</p>
+  </div>
+  {% endif %}
+{% endblock %}

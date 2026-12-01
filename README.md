@@ -23,6 +23,8 @@ python manage.py createsuperuser   # Admin-Zugang anlegen
 python manage.py runserver
 ```
 
+Neue Version holen: im Ordner `git pull`, dann `python manage.py migrate` und den Server neu starten.
+
 Dann im Browser öffnen: <http://127.0.0.1:8000/admin/>
 
 `stammdaten_laden` kann jederzeit erneut laufen. Einträge mit gleicher `id` werden aktualisiert, nichts wird doppelt angelegt.
@@ -45,6 +47,17 @@ In jeder Liste gibt es Suche, Filter, „aktiv“ direkt umschaltbar (inaktive E
 und die Knöpfe **Importieren** und **Exportieren**.
 
 ## CSV-Import
+
+Auf der **Startseite des Admins** steht oben die Tabelle **„CSV-Import (Datei-Import)“** mit allen Kategorien:
+pro Kategorie **⬇ Muster laden** (Muster-CSV mit allen Spalten und Beispielzeilen) und **Datei importieren**.
+Dieselben Knöpfe gibt es in jeder Liste (**Muster-CSV**, **Importieren**, **Exportieren**) und auf der Import-Seite.
+
+Ablauf: Muster laden → in Excel ausfüllen (Kopfzeile nicht ändern, Beispielzeilen ersetzen) → Datei importieren
+→ Vorschau prüfen → „Import bestätigen“.
+
+Kategorien mit Import: Sorten/Samen (Details und Katalog), Zelte, Lampen, Abluft, Dünger, Düngeschemata,
+Düngeschema-Gaben, Hersteller/Breeder.
+
 
 - Format wie die Dateien in `stammdaten/`: UTF-8, Trennzeichen `;` (Komma wird auch erkannt), Listen mit `|`,
   Maße als `61×122` (auch `61x122`), Wahrheitswerte `true/false` (auch `ja/nein`, `1/0`).

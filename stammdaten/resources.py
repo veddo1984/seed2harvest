@@ -141,6 +141,20 @@ def spalten(model, kopf=""):
     return reihe + rest
 
 
+class HerstellerResource(StammdatenResource):
+    """Hersteller und Breeder, Schlüssel ist der Name."""
+
+    slug = None
+    hersteller = None
+
+    class Meta(StammdatenResource.Meta):
+        model = Hersteller
+        name = "Hersteller / Breeder"
+        import_id_fields = ("name",)
+        fields = ("name", "ist_breeder", "website", "hinweis")
+        export_order = fields
+
+
 # ---------------------------------------------------------------- Sorten
 
 DETAIL_SPALTEN = ["slug", "name", "hersteller", "auto", "feminisiert", "regulaer", "genetik", "dominanz",

@@ -42,3 +42,13 @@
 .module caption, .module h2, .inline-group h2 { background: var(--grow-green-dark); }
 .object-tools a.import_link, .object-tools a.export_link { background: var(--grow-amber); color: var(--grow-charcoal); }
 .object-tools a.import_link:hover, .object-tools a.export_link:hover { background: var(--grow-green-dark); color: #fff; }
+
+/* Muster-CSV und Import-Übersicht */
+.object-tools a.muster_link { background: #fff; color: var(--grow-green-dark); border: 1px solid var(--grow-green-dark); }
+.object-tools a.muster_link:hover { background: var(--grow-green-dark); color: #fff; }
+.s2h-muster { background: #fff; border-left: 4px solid var(--grow-amber); padding: .6rem 1rem; margin: 1rem 0; }
+.s2h-muster ul { margin: .4rem 0; padding-left: 1rem; }
+.s2h-import { margin-bottom: 1.5rem; }
+.s2h-import table { width: 100%; }
+.s2h-import a.button { padding: 4px 10px; white-space: nowrap; color: #fff; }
+.s2h-import .s2h-zahl { white-space: nowrap; text-align: right; }

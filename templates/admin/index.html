@@ -1,0 +1,26 @@
+{% extends "admin/index.html" %}
+{% load import_uebersicht %}
+{% block content %}
+{% import_kategorien as kategorien %}
+{% if kategorien %}
+<div class="s2h-import">
+  <div class="module">
+    <table>
+      <caption>CSV-Import (Datei-Import)</caption>
+      <thead><tr><th>Kategorie</th><th class="s2h-zahl">Anzahl</th><th>Muster-CSV</th><th></th></tr></thead>
+      <tbody>
+      {% for k in kategorien %}
+        <tr>
+          <th scope="row"><a href="{{ k.liste }}">{{ k.name }}</a></th>
+          <td class="s2h-zahl">{{ k.anzahl }}</td>
+          <td>{% for name, url in k.muster %}<a href="{{ url }}" title="{{ name }}">⬇ {% if k.muster|length > 1 %}{{ name|truncatechars:28 }}{% else %}Muster laden{% endif %}</a>{% if not forloop.last %}<br>{% endif %}{% endfor %}</td>
+          <td><a class="button" href="{{ k.import }}">Datei importieren</a></td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endif %}
+{{ block.super }}
+{% endblock %}

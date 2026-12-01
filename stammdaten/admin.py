@@ -6,6 +6,7 @@ from import_export.admin import ImportExportModelAdmin
 
 from . import resources as r
 from .formate import FORMATE
+from .muster import MusterCsvMixin
 from .models import (Abluft, Duenger, Duengeschema, Hersteller, Lampe, SchemaGabe,
                      SchemaWoche, Sorte, Zelt)
 
@@ -16,7 +17,7 @@ admin.site.index_title = "Stammdaten und Benutzer"
 KOMPAKTER_TEXT = {models.TextField: {"widget": forms.Textarea(attrs={"rows": 3, "cols": 80})}}
 
 
-class StammdatenAdmin(ImportExportModelAdmin):
+class StammdatenAdmin(MusterCsvMixin, ImportExportModelAdmin):
     """Basis: CSV/Excel-Import und -Export, Aktiv-Schalter, Zeitstempel."""
 
     formats = FORMATE
@@ -44,8 +45,9 @@ META_FIELDSET = ("Bild, Quellen und Verwaltung", {
 
 
 @admin.register(Hersteller)
-class HerstellerAdmin(ImportExportModelAdmin):
+class HerstellerAdmin(MusterCsvMixin, ImportExportModelAdmin):
     formats = FORMATE
+    resource_classes = [r.HerstellerResource]
     list_display = ("name", "ist_breeder", "anzahl_sorten", "anzahl_hardware", "anzahl_duenger", "website")
     list_filter = ("ist_breeder",)
     search_fields = ("name",)
@@ -215,7 +217,7 @@ class SchemaWocheInline(admin.TabularInline):
 
 
 @admin.register(Duengeschema)
-class DuengeschemaAdmin(ImportExportModelAdmin):
+class DuengeschemaAdmin(MusterCsvMixin, ImportExportModelAdmin):
     formats = FORMATE
     resource_classes = [r.DuengeschemaResource]
     list_display = ("name", "hersteller", "substrat", "anzahl_wochen", "stand", "aktiv")
@@ -254,7 +256,7 @@ class SchemaWocheAdmin(admin.ModelAdmin):
 
 
 @admin.register(SchemaGabe)
-class SchemaGabeAdmin(ImportExportModelAdmin):
+class SchemaGabeAdmin(MusterCsvMixin, ImportExportModelAdmin):
     """Flache Liste aller Gaben – vor allem für CSV-Import/-Export der Schemata."""
 
     formats = FORMATE

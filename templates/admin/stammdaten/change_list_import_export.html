@@ -1,0 +1,7 @@
+{% extends "admin/import_export/change_list_import_export.html" %}
+{% block object-tools-items %}
+  {% for name, url in muster_links %}
+    <li><a href="{{ url }}" class="muster_link" title="{{ name }}">Muster-CSV{% if muster_links|length > 1 %} {{ forloop.counter }}{% endif %}</a></li>
+  {% endfor %}
+  {{ block.super }}
+{% endblock %}

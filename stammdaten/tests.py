@@ -107,3 +107,54 @@ class StammdatenLadenTests(TestCase):
         call_command("stammdaten_laden", verbosity=0)
         self.assertEqual(Sorte.objects.filter(hat_details=True).count(), 51)
         self.assertGreater(SchemaGabe.objects.count(), 400)
+
+
+class MusterCsvTests(TestCase):
+    """Jede Kategorie: Muster-CSV herunterladen und genau diese Datei wieder über den Admin importieren."""
+
+    @classmethod
+    def setUpTestData(cls):
+        cls.admin = get_user_model().objects.create_superuser("admin2", "a2@example.org", "pw")
+        if (settings.STAMMDATEN_DIR / "sorten_stammdaten.csv").exists():
+            call_command("stammdaten_laden", verbosity=0)
+
+    def test_muster_download_und_reimport(self):
+        from django.contrib import admin
+        from django.core.files.uploadedfile import SimpleUploadedFile
+        from .muster import MusterCsvMixin
+
+        self.client.force_login(self.admin)
+        startseite = self.client.get(reverse("admin:index"))
+        self.assertContains(startseite, "CSV-Import (Datei-Import)")
+        geprueft = []
+        for model, model_admin in admin.site._registry.items():
+            if not isinstance(model_admin, MusterCsvMixin):
+                continue
+            opts = model._meta
+            liste = self.client.get(reverse(f"admin:{opts.app_label}_{opts.model_name}_changelist"))
+            self.assertContains(liste, "Muster-CSV")
+            for nr, (name, url) in enumerate(model_admin.muster_links()):
+                antwort = self.client.get(url)
+                self.assertEqual(antwort.status_code, 200, url)
+                self.assertIn("attachment", antwort["Content-Disposition"])
+                inhalt = antwort.content
+                self.assertTrue(inhalt.startswith("﻿".encode()), url)
+                self.assertGreaterEqual(len(inhalt.decode("utf-8-sig").strip().splitlines()), 2, f"{name}: keine Beispielzeile")
+                import_url = reverse(f"admin:{opts.app_label}_{opts.model_name}_import")
+                self.assertContains(self.client.get(import_url), "Muster-CSV herunterladen")
+                vorschau = self.client.post(import_url, {
+                    "resource": nr, "format": 0,
+                    "import_file": SimpleUploadedFile("muster.csv", inhalt)})
+                self.assertEqual(vorschau.status_code, 200)
+                ergebnis = vorschau.context["result"]
+                self.assertFalse(ergebnis.has_errors() or ergebnis.has_validation_errors(),
+                                 f"{name}: {[e.error for _, es in ergebnis.row_errors() for e in es]}"
+                                 f"{[z.error_dict for z in ergebnis.invalid_rows]}")
+                formular = vorschau.context["confirm_form"]
+                bestaetigt = self.client.post(
+                    reverse(f"admin:{opts.app_label}_{opts.model_name}_process_import"),
+                    {k: formular[k].value() for k in formular.fields})
+                self.assertEqual(bestaetigt.status_code, 302, name)
+                geprueft.append(name)
+        self.assertGreaterEqual(len(geprueft), 9, geprueft)
+        self.assertTrue(Abluft.objects.filter(slug="beispiel-rohrluefter-125").exists())
