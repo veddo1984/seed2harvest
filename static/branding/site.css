@@ -1,0 +1,53 @@
+/* Seed2Harvest – Webseite (ergänzt farben.css) */
+body { background: var(--grow-cream); color: var(--grow-charcoal); min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.navbar-s2h { background: var(--grow-green-dark); }
+.navbar-s2h .navbar-brand { font-weight: 700; letter-spacing: .2px; }
+.navbar-s2h .navbar-brand img { width: 36px; height: 36px; }
+.btn-primary { --bs-btn-bg: var(--grow-green); --bs-btn-border-color: var(--grow-green);
+  --bs-btn-hover-bg: var(--grow-green-dark); --bs-btn-hover-border-color: var(--grow-green-dark);
+  --bs-btn-active-bg: var(--grow-green-dark); --bs-btn-disabled-bg: var(--grow-green); --bs-btn-disabled-border-color: var(--grow-green); }
+.btn-outline-primary { --bs-btn-color: var(--grow-green-dark); --bs-btn-border-color: var(--grow-green);
+  --bs-btn-hover-bg: var(--grow-green); --bs-btn-hover-border-color: var(--grow-green); --bs-btn-active-bg: var(--grow-green-dark); }
+.btn-warning { --bs-btn-bg: var(--grow-amber); --bs-btn-border-color: var(--grow-amber); --bs-btn-hover-bg: #e0952a; --bs-btn-hover-border-color: #e0952a; }
+.text-gruen { color: var(--grow-green-dark); }
+.bg-gruen-hell { background: #e8f5e9; }
+h1, h2, h3, h4 { color: var(--grow-green-dark); }
+.card { border-color: #e6e2d6; }
+.form-check-input:checked { background-color: var(--grow-green); border-color: var(--grow-green); }
+.form-range::-webkit-slider-thumb { background: var(--grow-green); }
+.form-range::-moz-range-thumb { background: var(--grow-green); }
+
+/* Startseite */
+.hero { background: linear-gradient(180deg, #fff 0%, var(--grow-cream) 100%); border-bottom: 1px solid #ece7da; }
+.hero img.budman { max-width: 260px; width: 60%; }
+.vorteil .bi { font-size: 2rem; color: var(--grow-green); }
+
+/* Assistent */
+.schritte { display: flex; gap: .5rem; counter-reset: schritt; }
+.schritte .schritt { flex: 1; text-align: center; font-size: .9rem; color: #8a8a8a; }
+.schritte .schritt .punkt { display: inline-flex; width: 2rem; height: 2rem; border-radius: 50%; align-items: center;
+  justify-content: center; border: 2px solid #cfcab9; background: #fff; font-weight: 600; margin-bottom: .25rem; }
+.schritte .schritt.fertig .punkt { background: var(--grow-green); border-color: var(--grow-green); color: #fff; }
+.schritte .schritt.aktiv .punkt { border-color: var(--grow-green-dark); color: var(--grow-green-dark); }
+.schritte .schritt.aktiv { color: var(--grow-green-dark); font-weight: 600; }
+.schritte a { color: inherit; text-decoration: none; }
+
+/* Hinweise */
+.hinweis-warnung { border-left: 5px solid var(--grow-amber); background: #fff8ec; }
+.hinweis-info { border-left: 5px solid #9e9e9e; background: #f6f6f4; }
+.hinweis-ok { border-left: 5px solid var(--grow-green); background: #f1f8f1; }
+
+/* Grow */
+.pflanze-foto { height: 140px; object-fit: cover; }
+.pflanze-foto-leer { height: 140px; background: #eef3ea; display: flex; align-items: center; justify-content: center;
+  color: var(--grow-green); font-size: 2.5rem; }
+.phase-badge { background: var(--grow-green); }
+.phase-bluete { background: var(--grow-amber); color: var(--grow-charcoal); }
+.phase-geerntet { background: var(--grow-charcoal); }
+.timeline-eintrag { border-left: 3px solid #d7e8d3; padding-left: 1rem; margin-left: .5rem; position: relative; }
+.timeline-eintrag::before { content: ""; position: absolute; left: -8px; top: .35rem; width: 13px; height: 13px;
+  border-radius: 50%; background: var(--grow-green); border: 2px solid #fff; }
+.eintrag-foto { width: 96px; height: 96px; object-fit: cover; border-radius: .5rem; }
+.wert { font-variant-numeric: tabular-nums; }
+footer { color: #777; font-size: .85rem; }

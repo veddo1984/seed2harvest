@@ -1,0 +1,105 @@
+{% extends "base.html" %}{% load static %}
+{% block title %}{{ grow.name }} – Seed2Harvest{% endblock %}
+{% block inhalt %}
+<div class="container py-4">
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+    <div>
+      <h1 class="h3 mb-0">{{ grow.name }}</h1>
+      <div class="text-muted small">{{ grow.zelt_bezeichnung }}{% if grow.lampe %} · {{ grow.lampe }}{% endif %}{% if grow.duengeschema %} · {{ grow.duengeschema }}{% endif %}</div>
+    </div>
+    <div class="text-end">
+      <span class="badge fs-6 {% if grow.status == 'aktiv' %}phase-badge{% elif grow.status == 'trocknung' %}phase-bluete{% else %}text-bg-dark{% endif %}">{{ grow.get_status_display }}</span>
+      {% if grow.tag and grow.status == 'aktiv' %}<div class="fw-semibold text-gruen mt-1">Tag {{ grow.tag }} · Woche {{ grow.woche }}</div>{% endif %}
+    </div>
+  </div>
+
+  {% if grow.status != 'abgeschlossen' %}
+  <div class="d-flex flex-wrap gap-2 mb-4">
+    <a class="btn btn-primary" href="{% url 'grows:eintrag_neu' grow.pk %}"><i class="bi bi-journal-plus"></i> Neuer Eintrag</a>
+    {% if grow.duengeschema %}<a class="btn btn-outline-primary" href="{% url 'grows:eintrag_neu' grow.pk %}?schema=1"><i class="bi bi-droplet"></i> Düngen nach Schema</a>{% endif %}
+    <a class="btn btn-outline-secondary" href="{% url 'grows:analyse' grow.pk %}"><i class="bi bi-clipboard-check"></i> Plan &amp; Analyse</a>
+  </div>
+  {% endif %}
+
+  {% for h in hinweise %}{% include "grows/_hinweis.html" %}{% endfor %}
+
+  <h2 class="h5 mt-2">Pflanzen</h2>
+  <div class="row g-3 mb-4">
+    {% for p in pflanzen %}
+    <div class="col-sm-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        {% if p.foto %}<img class="card-img-top pflanze-foto" src="{{ p.foto.bild.url }}" alt="Foto {{ p }}">{% else %}<div class="card-img-top pflanze-foto-leer"><i class="bi bi-flower2"></i></div>{% endif %}
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-start">
+            <h3 class="h6 mb-1">Topf {{ p.nummer }}{% if p.bezeichnung %} · {{ p.bezeichnung }}{% endif %}</h3>
+            <span class="badge phase-badge {% if p.phase == 'bluete' %}phase-bluete{% elif p.phase == 'geerntet' %}phase-geerntet{% endif %}">{{ p.get_phase_display }}</span>
+          </div>
+          <div>{{ p.sorte_name }}{% if p.ist_auto %} <span class="badge text-bg-light">Auto</span>{% endif %}</div>
+          <div class="small text-muted">{{ p.topf_liter|floatformat:"-1" }} L{% if p.letzte_hoehe is not None %} · {{ p.letzte_hoehe|floatformat:"-1" }} cm hoch{% endif %}</div>
+          {% if p.ernte_obj %}
+            <div class="small mt-2">Nass {{ p.ernte_obj.nassgewicht_g|floatformat:"-1"|default:"–" }} g · Trocken {{ p.ernte_obj.trockengewicht_g|floatformat:"-1"|default:"–" }} g</div>
+          {% elif p.erntetag %}<div class="small text-muted mt-2">Ernte ca. {{ p.erntetag|date:"d.m.Y" }}</div>{% endif %}
+        </div>
+        <div class="card-footer bg-transparent d-flex flex-wrap gap-1">
+          {% if not p.ernte_obj %}<a class="btn btn-sm btn-outline-primary" href="{% url 'grows:eintrag_neu' grow.pk %}?pflanze={{ p.pk }}">Eintrag</a>{% endif %}
+          <a class="btn btn-sm btn-outline-secondary" href="{% url 'grows:ernte' p.pk %}">{% if p.ernte_obj %}Ernte{% else %}Ernten{% endif %}</a>
+          {% if p.ernte_obj %}<a class="btn btn-sm btn-outline-secondary" href="{% url 'grows:rosin' p.pk %}">Rosin{% if p.rosin_pressungen.all %} ({{ p.rosin_pressungen.all|length }}){% endif %}</a>{% endif %}
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="card shadow-sm mb-4" {% if not verlauf %}hidden{% endif %}>
+    <div class="card-body">
+      <h2 class="h5">Höhenverlauf</h2>
+      <canvas id="hoehe" height="110"></canvas>
+    </div>
+  </div>
+
+  <h2 class="h5" id="tagebuch">Tagebuch</h2>
+  {% for e in eintraege %}
+  <div class="timeline-eintrag pb-4">
+    <div class="d-flex justify-content-between flex-wrap">
+      <div><strong>{{ e.zeitpunkt|date:"D, d.m.Y H:i" }}</strong>{% if e.tag %} <span class="text-muted">· Tag {{ e.tag }}</span>{% endif %}
+        · {% if e.pflanze %}Topf {{ e.pflanze.nummer }} ({{ e.pflanze.sorte_name }}){% else %}Ganzes Zelt{% endif %}
+        {% if e.phase %}<span class="badge phase-badge {% if e.phase == 'bluete' %}phase-bluete{% endif %}">{{ e.get_phase_display }}</span>{% endif %}</div>
+      <a class="small" href="{% url 'grows:eintrag' grow.pk e.pk %}"><i class="bi bi-pencil"></i> bearbeiten</a>
+    </div>
+    <div class="small wert mt-1">
+      {% if e.hoehe_cm is not None %}<span class="me-3"><i class="bi bi-arrows-vertical"></i> {{ e.hoehe_cm|floatformat:"-1" }} cm</span>{% endif %}
+      {% if e.temperatur_c is not None %}<span class="me-3"><i class="bi bi-thermometer-half"></i> {{ e.temperatur_c|floatformat:"-1" }} °C</span>{% endif %}
+      {% if e.luftfeuchte_prozent is not None %}<span class="me-3"><i class="bi bi-moisture"></i> {{ e.luftfeuchte_prozent|floatformat:"0" }} %</span>{% endif %}
+      {% if e.vpd_kpa is not None %}<span class="me-3">VPD {{ e.vpd_kpa|floatformat:2 }} kPa</span>{% endif %}
+      {% if e.licht_h is not None %}<span class="me-3"><i class="bi bi-sun"></i> {{ e.licht_h }} h{% if e.lampe_dimmung_prozent is not None %}, {{ e.lampe_dimmung_prozent }} %{% endif %}</span>{% endif %}
+      {% if e.wasser_l is not None %}<span class="me-3"><i class="bi bi-droplet"></i> {{ e.wasser_l|floatformat:"-1" }} L</span>{% endif %}
+      {% if e.ph is not None %}<span class="me-3">pH {{ e.ph|floatformat:"-1" }}</span>{% endif %}
+      {% if e.ec_ms_cm is not None %}<span class="me-3">EC {{ e.ec_ms_cm|floatformat:"-2" }}</span>{% endif %}
+    </div>
+    {% with gaben=e.duengergaben.all %}{% if gaben %}<div class="small mt-1"><i class="bi bi-eyedropper"></i> {% for g in gaben %}{{ g.duenger_name }} {{ g.menge|floatformat:"-2" }} {{ g.einheit }}{% if not forloop.last %}, {% endif %}{% endfor %}</div>{% endif %}{% endwith %}
+    {% if e.massnahmen %}<div class="small mt-1"><i class="bi bi-scissors"></i> {{ e.massnahmen_text }}</div>{% endif %}
+    {% if e.notiz %}<div class="mt-1">{{ e.notiz|linebreaksbr }}</div>{% endif %}
+    {% with fotos=e.fotos.all %}{% if fotos %}<div class="d-flex flex-wrap gap-2 mt-2">{% for f in fotos %}<a href="{{ f.bild.url }}" target="_blank"><img class="eintrag-foto" src="{{ f.bild.url }}" alt="{{ f.beschreibung }}"></a>{% endfor %}</div>{% endif %}{% endwith %}
+  </div>
+  {% empty %}
+  <p class="text-muted">Noch keine Einträge. Halte den Start mit einem ersten Foto fest.</p>
+  {% endfor %}
+</div>
+{{ verlauf|json_script:"verlauf" }}
+{% endblock %}
+{% block skripte %}
+<script src="{% static 'vendor/chartjs/chart.umd.js' %}"></script>
+<script>
+  const daten = JSON.parse(document.getElementById('verlauf').textContent);
+  if (daten.length) {
+    const farben = ['#4CAF50', '#F2A93B', '#1B5E20', '#8D6E63', '#26A69A', '#AB47BC', '#5C6BC0', '#EF5350'];
+    new Chart(document.getElementById('hoehe'), {
+      type: 'line',
+      data: {datasets: daten.map((d, i) => ({...d, borderColor: farben[i % farben.length], backgroundColor: farben[i % farben.length], tension: .25}))},
+      options: {parsing: {xAxisKey: 'x', yAxisKey: 'y'},
+        scales: {x: {type: 'category', labels: [...new Set(daten.flatMap(d => d.data.map(p => p.x)))].sort()},
+                 y: {beginAtZero: true, title: {display: true, text: 'Höhe (cm)'}}}}
+    });
+  }
+</script>
+{% endblock %}

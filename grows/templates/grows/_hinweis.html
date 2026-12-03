@@ -1,0 +1,22 @@
+<div class="card mb-3 {% if h.bestaetigt %}hinweis-ok{% elif h.schwere == 'warnung' %}hinweis-warnung{% else %}hinweis-info{% endif %}">
+  <div class="card-body">
+    <div class="d-flex gap-3">
+      <div class="fs-4">{% if h.bestaetigt %}<i class="bi bi-check-circle-fill text-success"></i>{% elif h.schwere == 'warnung' %}<i class="bi bi-exclamation-triangle-fill" style="color:var(--grow-amber)"></i>{% else %}<i class="bi bi-info-circle text-secondary"></i>{% endif %}</div>
+      <div class="flex-grow-1">
+        <h3 class="h6 mb-1">{{ h.titel }}</h3>
+        <p class="mb-2">{{ h.text }}</p>
+        {% with ps=h.pflanzen.all %}{% if ps %}<div class="small text-muted mb-2">Betrifft: {% for p in ps %}Topf {{ p.nummer }}{% if not forloop.last %}, {% endif %}{% endfor %}</div>{% endif %}{% endwith %}
+        {% if h.schwere == 'warnung' %}
+          {% if h.bestaetigt %}
+            <span class="small text-success"><i class="bi bi-check2"></i> Zur Kenntnis genommen am {{ h.bestaetigt_am|date:"d.m.Y H:i" }}</span>
+          {% else %}
+            <form method="post" action="{% url 'grows:bestaetigen' h.pk %}">{% csrf_token %}
+              <input type="hidden" name="weiter" value="{{ request.path }}">
+              <button class="btn btn-sm btn-warning" type="submit"><i class="bi bi-check2"></i> Zur Kenntnis genommen</button>
+            </form>
+          {% endif %}
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>

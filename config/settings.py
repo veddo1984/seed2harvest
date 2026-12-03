@@ -42,10 +42,12 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     # Drittanbieter
     "rest_framework",
+    "rest_framework.authtoken",
     "import_export",
     # Eigene Apps
     "accounts",
     "stammdaten",
+    "grows",
 ]
 
 MIDDLEWARE = [
@@ -70,6 +72,7 @@ TEMPLATES = [
                 "django.template.context_processors.request",
                 "django.contrib.auth.context_processors.auth",
                 "django.contrib.messages.context_processors.messages",
+                "django.template.context_processors.media",
             ],
         },
     },
@@ -145,7 +148,39 @@ IMPORT_EXPORT_SKIP_ADMIN_LOG = False
 IMPORT_EXPORT_IMPORT_PERMISSION_CODE = "add"
 
 REST_FRAMEWORK = {
+    "DEFAULT_AUTHENTICATION_CLASSES": [
+        "rest_framework.authentication.SessionAuthentication",
+        "rest_framework.authentication.TokenAuthentication",  # für die Android-App
+    ],
     "DEFAULT_PERMISSION_CLASSES": ["rest_framework.permissions.IsAuthenticatedOrReadOnly"],
     "DEFAULT_PAGINATION_CLASS": "rest_framework.pagination.PageNumberPagination",
     "PAGE_SIZE": 50,
+}
+
+# Hochgeladene Dateien (Fotos aus dem Grow-Tagebuch)
+MEDIA_URL = "media/"
+MEDIA_ROOT = Path(os.environ.get("DJANGO_MEDIA_ROOT", BASE_DIR / "media"))
+FOTO_MAX_MB = 10          # größere Fotos werden abgelehnt
+FOTO_MAX_PIXEL = 2000     # längere Seite, größere Fotos werden verkleinert
+DATA_UPLOAD_MAX_MEMORY_SIZE = 12 * 1024 * 1024
+
+# Anmeldung auf der Webseite
+LOGIN_URL = "login"
+LOGIN_REDIRECT_URL = "grows:liste"
+LOGOUT_REDIRECT_URL = "start"
+# E-Mails (Passwort vergessen) lokal nur in der Konsole ausgeben
+EMAIL_BACKEND = os.environ.get("DJANGO_EMAIL_BACKEND", "django.core.mail.backends.console.EmailBackend")
+DEFAULT_FROM_EMAIL = os.environ.get("DJANGO_DEFAULT_FROM_EMAIL", "Seed2Harvest <noreply@localhost>")
+
+# Schwellwerte der Grow-Analyse (Standardwerte siehe grows/analyse.py)
+GROW_ANALYSE = {
+    "LAMPE_HOEHE_CM": 10,
+    "LAMPE_ABSTAND_CM": 30,
+    "AUFHAENGUNG_CM": 5,
+    "HOEHE_KNAPP_PROZENT": 90,
+    "ERNTE_ABSTAND_WARNUNG_TAGE": 7,
+    "ERNTE_ABSTAND_INFO_TAGE": 3,
+    "TROCKNUNG_TAGE": 14,
+    "KEIMUNG_TAGE": 7,
+    "STRETCH_ANTEIL_PROZENT": 50,
 }

@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Grow planen: Analyse – Seed2Harvest{% endblock %}
+{% block inhalt %}
+<div class="container py-4" style="max-width:900px">
+  <h1 class="h3">{{ grow.name }}</h1>
+  {% include "grows/_schritte.html" %}
+  <h2 class="h5">4. Analyse deines Plans</h2>
+  <div class="card shadow-sm mb-4"><div class="card-body">
+    <div class="row small g-3">
+      <div class="col-md-4"><div class="text-muted">Zelt</div><strong>{{ grow.zelt_bezeichnung }}</strong></div>
+      <div class="col-md-4"><div class="text-muted">Lampe</div><strong>{{ grow.lampe|default:"keine gewählt" }}</strong><div class="text-muted">Platz für Lampe und Abstand: {{ lampenraum }} cm</div></div>
+      <div class="col-md-4"><div class="text-muted">Start</div><strong>{% if grow.geplanter_start %}{{ grow.geplanter_start|date:"d.m.Y" }}{% else %}heute{% endif %}</strong></div>
+    </div>
+    <div class="table-responsive mt-3">
+      <table class="table table-sm align-middle mb-0">
+        <thead><tr><th>Topf</th><th>Sorte</th><th class="text-end">Nutzbare Höhe</th><th class="text-end">Max. Höhe Sorte</th><th class="text-end">Ernte ca.</th></tr></thead>
+        <tbody>
+        {% for p in pflanzen %}
+          <tr><td>{{ p.nummer }} · {{ p.topf_liter|floatformat:"-1" }} L</td>
+            <td>{{ p.sorte_name }}{% if p.ist_auto %} <span class="badge text-bg-light">Auto</span>{% endif %}</td>
+            <td class="text-end wert">{{ p.nutzbar }} cm</td>
+            <td class="text-end wert">{% if p.sorte.max_hoehe_indoor_cm %}{{ p.sorte.max_hoehe_indoor_cm }} cm{% elif p.sorte.hoehe_hinweis %}<span class="text-muted">„{{ p.sorte.hoehe_hinweis }}“</span>{% else %}<span class="text-muted">unbekannt</span>{% endif %}</td>
+            <td class="text-end wert">{% if p.erntetag %}{{ p.erntetag|date:"d.m.Y" }}{% else %}<span class="text-muted">unbekannt</span>{% endif %}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div></div>
+
+  <div id="hinweise">
+  {% for h in hinweise %}{% include "grows/_hinweis.html" %}{% empty %}
+    <div class="card mb-3 hinweis-ok"><div class="card-body"><i class="bi bi-check-circle-fill text-success"></i> Keine Probleme gefunden. Dein Plan passt.</div></div>
+  {% endfor %}
+  </div>
+
+  {% if grow.status == 'planung' %}
+  <div class="d-flex justify-content-between align-items-center mt-4">
+    <a class="btn btn-link" href="{% url 'grows:sorten' grow.pk %}"><i class="bi bi-arrow-left"></i> Sorten</a>
+    <form method="post" action="{% url 'grows:starten' grow.pk %}">{% csrf_token %}
+      {% if grow.kann_starten %}
+        <button class="btn btn-primary btn-lg" type="submit"><i class="bi bi-play-fill"></i> Grow starten</button>
+      {% else %}
+        <span class="small text-muted me-2">Bitte erst alle Warnungen zur Kenntnis nehmen.</span>
+        <button class="btn btn-primary btn-lg" type="submit" disabled>Grow starten</button>
+      {% endif %}
+    </form>
+  </div>
+  <form method="post" action="{% url 'grows:loeschen' grow.pk %}" class="text-end mt-4" onsubmit="return confirm('Diesen Plan wirklich löschen?')">{% csrf_token %}
+    <button class="btn btn-sm btn-link text-danger" type="submit">Plan löschen</button>
+  </form>
+  {% endif %}
+</div>
+{% endblock %}

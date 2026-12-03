@@ -1,0 +1,42 @@
+{% extends "base.html" %}{% load static %}
+{% block title %}Seed2Harvest – vom Samen bis zur Ernte{% endblock %}
+{% block inhalt %}
+<section class="hero py-5">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-md-7">
+        <h1 class="display-5 fw-bold">Vom Samen bis zur Ernte.</h1>
+        <p class="lead my-4">Seed2Harvest begleitet deinen Grow: Du planst Zelt, Töpfe und Sorten, bekommst
+          rechtzeitig Warnungen vor Problemen und hältst alles im Tagebuch fest, bis zum Trockengewicht.</p>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="btn btn-primary btn-lg" href="{% url 'registrieren' %}">Kostenlos registrieren</a>
+          <a class="btn btn-outline-primary btn-lg" href="{% url 'login' %}">Anmelden</a>
+        </div>
+      </div>
+      <div class="col-md-5 text-center">
+        <img class="budman" src="{% static 'branding/logo-400.png' %}" alt="Budman, das Maskottchen von Seed2Harvest">
+      </div>
+    </div>
+  </div>
+</section>
+<section class="container py-5">
+  <img src="{% static 'branding/header-samen-bis-pflanze.svg' %}" alt="" class="img-fluid d-block mx-auto mb-5" style="max-height:160px">
+  <div class="row g-4 text-center">
+    <div class="col-md-4 vorteil">
+      <i class="bi bi-rulers"></i>
+      <h2 class="h5 mt-2">Grow planen</h2>
+      <p>Zelt aus der Liste oder eigene Maße, Töpfe in Litern, Sorten von Ethos, Humboldt, Anesia und mehr.</p>
+    </div>
+    <div class="col-md-4 vorteil">
+      <i class="bi bi-exclamation-triangle"></i>
+      <h2 class="h5 mt-2">Probleme früh sehen</h2>
+      <p>Wird eine Sorte zu hoch fürs Zelt? Werden die Pflanzen zu unterschiedlichen Zeiten reif? Du erfährst es vor dem Start.</p>
+    </div>
+    <div class="col-md-4 vorteil">
+      <i class="bi bi-journal-text"></i>
+      <h2 class="h5 mt-2">Tagebuch bis zur Ernte</h2>
+      <p>Fotos, Höhe, Klima, pH, EC und Dünger. Am Ende Nass- und Trockengewicht und deine Rosin-Bewertung.</p>
+    </div>
+  </div>
+</section>
+{% endblock %}
